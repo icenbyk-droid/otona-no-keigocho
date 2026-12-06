@@ -36,7 +36,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '見積書の確認依頼に対して「参考に」は他人事のように響き不適切です。',
       },
     ],
-    takeaway: '見積書・契約書などの送付には「ご査収ください」、一般資料には「ご確認ください／ご高覧ください」。',
+    takeaway: '見積書・契約書などの送付には「ご査収ください」、一般資料には「ご確認ください／ご高覧ください」と使い分けます。',
   },
   {
     id: 'email-002',
@@ -73,14 +73,14 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '「見落とし」と相手のミスを決めつける書き方は避けるべきです。',
       },
     ],
-    takeaway: '催促メールでは「ご多忙のところ恐縮ですが」「行き違いでしたらご容赦ください」を添えるのがプロの気配り。',
+    takeaway: '催促メールでは「ご多忙のところ恐縮ですが」「行き違いでしたらご容赦ください」を添えるのがプロの気配りです。',
   },
   {
     id: 'email-003',
     categoryId: 'email_chat',
     isPremium: true,
     difficulty: 2,
-    situation: '取引先から届いたメールにすぐ返信する際、書き出しの挨拶を書く場面。',
+    situation: 'これまで取引のない新規の取引先へ、初めてメールを送る場面。',
     prompt: '初めてやり取りする取引先へのメールの書き出しとして正しいのは？',
     keigoTag: 'business',
     keigoDirection: 'ビジネス文書',
@@ -107,10 +107,10 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         id: 'D',
         text: '平素は格別のご高配を賜り、ご苦労様でございます。',
         isCorrect: false,
-        reason: '「ご苦労様」は目下への語であり、結びとして完全に誤用です。',
+        reason: '「ご苦労様」は目下への語であり、書き出しの挨拶として完全に誤用です（「平素は」も初対面には不自然です）。',
       },
     ],
-    takeaway: '社外への初回メールは「初めてご連絡いたします」、2回目以降は「いつもお世話になっております」。',
+    takeaway: '社外への初回メールは「初めてご連絡いたします」、2回目以降は「いつもお世話になっております」と使い分けます。',
   },
   {
     id: 'email-004',
@@ -118,9 +118,9 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     isPremium: true,
     difficulty: 2,
     situation: '取引先へ「念のため、こちらでも資料を共有しておきます」とメールで送る場面。',
-    prompt: '「念のため」をビジネスメールにふさわしい丁寧語に言い換えるなら？',
+    prompt: '「念のため」を角を立てずに柔らかく伝えるビジネスメールの表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '丁寧な言い換え',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -136,9 +136,9 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: '確認のため、資料をお送りいたします。',
+        text: '一応、資料をお送りいたします。',
         isCorrect: false,
-        reason: '悪くはありませんが、少し事務的。「念のため」の柔らかさを出すなら別の語が上品です。',
+        reason: '「一応」は投げやり・不確かな印象を与えるため、社外ビジネスメールでは避けるべき表現です。',
       },
       {
         id: 'D',
@@ -147,7 +147,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '「念のためではございますが」または「確認のためではございますが」で角のない配慮になります。',
       },
     ],
-    takeaway: '「念のため」は単体だとぶっきらぼう。「念のためではございますが」「お含みおきください」等で和らげます。',
+    takeaway: '「念のため」は単体だとぶっきらぼうなため、「念のためではございますが」や「確認のためではございますが」で和らげます。',
   },
   {
     id: 'email-005',
@@ -157,13 +157,13 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '社外メールの末尾に「返信は不要です」と気遣いを書き添える場面。',
     prompt: '相手への配慮が最もスマートに伝わる表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '配慮・クッション',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
         text: 'なお、本メールへのご返信は結構でございます。',
         isCorrect: false,
-        reason: '「結構です」は断りのニュアンスが強く、冷たい印象を与えやすい表現です。',
+        reason: '「結構でございます」は断りのニュアンスが強く、冷たい印象を与えやすい表現です。',
       },
       {
         id: 'B',
@@ -184,7 +184,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '「ご遠慮ください」は禁止の意味合いが強く、取引先に使うと失礼にあたります。',
       },
     ],
-    takeaway: '返信不要を伝える際は「ご返信には及びません」「ご返信のお気遣いは無用でございます」。',
+    takeaway: '返信不要を伝える際は「ご返信には及びません」「ご返信のお気遣いは無用でございます」と添えます。',
   },
   {
     id: 'email-006',
@@ -194,7 +194,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の部署宛てに、個人名がわからない状態でメールを送る場面。',
     prompt: '会社や部署など組織宛ての正しい宛名表記はどれ？',
     keigoTag: 'business',
-    keigoDirection: '宛名・敬称',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -231,7 +231,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の営業部長である鈴木氏宛てにメールを送る場面。',
     prompt: '役職名と氏名を併記するときの正しい宛名表記は？',
     keigoTag: 'business',
-    keigoDirection: '宛名・敬称',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -268,7 +268,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: 'プロジェクトに関係する複数名の社外メンバーへ一斉に案内メールを送る場面。',
     prompt: '「各位」を用いた宛名表記として正しいものは？',
     keigoTag: 'business',
-    keigoDirection: '宛名・敬称',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -305,7 +305,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の担当者（高橋氏）をToに、その上司である営業部長（佐藤氏）をCCに入れてメールを送る場面。',
     prompt: '本文冒頭の宛名表記として最も適切なのは？',
     keigoTag: 'business',
-    keigoDirection: '連名・CC宛名',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -332,7 +332,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '「御中」と個人宛ての「様」を併用しているため誤りです。',
       },
     ],
-    takeaway: '社外CC宛名も敬称は必須。Toを主とし、「（CC：部長 〇〇様）」と役職順に丁寧に記載します。',
+    takeaway: '社外CC宛名も敬称は必須。Toを主とし、「（CC：部長 〇〇様）」と「役職＋氏名＋様」の形で丁寧に記載します。',
   },
   {
     id: 'email-010',
@@ -342,7 +342,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の採用窓口へ問い合わせメールを送る際、具体的な担当者名がわからない場面。',
     prompt: '部署内の担当者個人に向けて宛名を書く場合の正しい表記は？',
     keigoTag: 'business',
-    keigoDirection: '宛名・敬称',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -379,7 +379,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '半年前に名刺交換して以来、久しぶりに連絡する取引先へメールを書く場面。',
     prompt: '間が空いた取引先への書き出しとして最も適切な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '書き出し・挨拶',
+    keigoDirection: '丁重語',
     choices: [
       {
         id: 'A',
@@ -406,7 +406,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '半年ぶりの相手に対して「いつも大変」と続けると文意に矛盾が生じます。',
       },
     ],
-    takeaway: '久々の取引先メールは「お久しぶりです」ではなく「ご無沙汰しております」がビジネス標準。',
+    takeaway: '久々の取引先メールは「お久しぶりです」ではなく「ご無沙汰しております」がビジネス標準です。',
   },
   {
     id: 'email-012',
@@ -416,7 +416,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先からの問い合わせメールに、社内確認に時間がかかり2日遅れて返信する場面。',
     prompt: '返信が遅れたことを誠実に詫びる書き出しとして最適なのは？',
     keigoTag: 'cushion',
-    keigoDirection: 'お詫び・書き出し',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -450,7 +450,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     categoryId: 'email_chat',
     isPremium: true,
     difficulty: 2,
-    situation: '急ぎの調整が必要になり、取引先へ夜21時過ぎにメールを送信せざるを得ない場面。',
+    situation: '急ぎの調整が必要になり、取引先へ21時過ぎにメールを送信せざるを得ない場面。',
     prompt: '送信時間帯への配慮を添える書き出しとして最も適切なのは？',
     keigoTag: 'cushion',
     keigoDirection: 'クッション言葉',
@@ -490,7 +490,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の担当者が長期休暇に入る直前に、確認依頼メールの結びを書く場面。',
     prompt: '相手の休暇を気遣い、負担をかけない結びとして最もスマートなのは？',
     keigoTag: 'cushion',
-    keigoDirection: '配慮・クッション',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -554,7 +554,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '丁寧語「ます」に「でございます」を続けるのは文法的な誤りです。',
       },
     ],
-    takeaway: '通常の社外メールは「よろしくお願いいたします」、役員宛てや重要な挨拶では「よろしくお願い申し上げます」。',
+    takeaway: '通常の社外メールは「よろしくお願いいたします」、役員宛てや重要な挨拶では「よろしくお願い申し上げます」と使い分けます。',
   },
   {
     id: 'email-016',
@@ -564,13 +564,13 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の社長・役員へ、自社で作成した新規事業の提案書を添付して見てもらう場面。',
     prompt: '目上の方に「ご覧いただきたい」と品格を込めて伝える最適な表現は？',
     keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（上級尊敬）',
+    keigoDirection: '相手↑（最上級尊敬）',
     choices: [
       {
         id: 'A',
         text: '添付の提案書をご笑覧いただけますと幸いです。',
         isCorrect: false,
-        reason: '「ご笑覧」は「つまらないものですが笑ってご覧ください」という強い謙遜語。自信を持って示す提案書には不向きです。',
+        reason: '「ご笑覧」は「つまらないものですが笑ってご覧ください」という強い謙遜表現。自信を持って示す提案書には不向きです。',
       },
       {
         id: 'B',
@@ -635,16 +635,16 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     categoryId: 'email_chat',
     isPremium: true,
     difficulty: 3,
-    situation: '機密性の高い資料をパスワード付きで送付し、パスワードは別メールで案内する場面。',
+    situation: '先方の規定により、添付ファイルの閲覧用パスワードを別メールで案内する場面。',
     prompt: '1通目のメールに添える「パスワード別送」の案内として最も適切なのは？',
     keigoTag: 'business',
-    keigoDirection: '資料送付マナー',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
-        text: 'なお、閲覧用パスワードはセキュリティ上、別メールにてお送りいたします。',
+        text: 'なお、閲覧用パスワードは別メールにてお送りいたします。',
         isCorrect: true,
-        reason: '別送の理由も簡潔に添えつつ、丁寧かつ誤解のない表現で案内できています。',
+        reason: '別送である旨を丁寧かつ簡潔に、誤解のない敬語表現で案内できています。',
       },
       {
         id: 'B',
@@ -675,7 +675,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '先ほど送った会議資料の数値に誤りが見つかり、急いで修正版を差し替え送付する場面。',
     prompt: 'お詫びと資料差し替えのお願いを最も適切に伝える表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'お詫び・依頼',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -693,7 +693,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         id: 'C',
         text: '大変失礼いたしました。先ほどお送りした資料に誤りがございましたため、修正版をお送りいたします。恐れ入りますが、差し替えをお願いいたします。',
         isCorrect: true,
-        reason: '冒頭のお詫び・原因の明示・修正版送付・丁寧な差し替え依頼の4要素が過不足なく揃っています。',
+        reason: '冒頭のお詫び・誤りがあった事実の明示・修正版送付・丁寧な差し替え依頼の4要素が過不足なく揃っています。',
       },
       {
         id: 'D',
@@ -702,7 +702,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '訂正資料の確認依頼に「ご笑覧ください」を使うのは場面にそぐわない誤用です。',
       },
     ],
-    takeaway: '差し替え連絡は「お詫び→誤りの箇所・理由→修正版送付→恐れ入りますが差し替えをお願いいたします」の順が鉄則。',
+    takeaway: '差し替え連絡は「お詫び→誤りの箇所・理由→修正版送付→恐れ入りますが差し替えをお願いいたします」の順が鉄則です。',
   },
   {
     id: 'email-020',
@@ -712,7 +712,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '「資料を添付します」と書いたメールを、ファイルをつけ忘れて送信してしまった直後の場面。',
     prompt: '添付忘れをスマートに詫びて資料を追送する表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'お詫び・追送',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -749,7 +749,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先に資料の確認を依頼する際、今週金曜日の17時までに返信がほしい場面。',
     prompt: '角を立てずに回答期限を明確に伝える表現として最も適切なのは？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋依頼',
+    keigoDirection: 'クッション言葉',
     choices: [
       {
         id: 'A',
@@ -786,7 +786,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '回答期限の前日にリマインドメールを送る際、相手がすでに送信済みかもしれない場合への配慮を添える場面。',
     prompt: '行き違いだったときの気遣いとして最も洗練された定型表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '行き違いへの配慮',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -813,7 +813,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '「結構でございます」は拒絶・冷淡な印象になりやすいため避けるべきです。',
       },
     ],
-    takeaway: '催促・リマインドの末尾には「行き違いですでにご対応済みでしたら、何卒ご容赦（ご放念）ください」。',
+    takeaway: '催促・リマインドの末尾には「行き違いですでにご対応済みでしたら、何卒ご容赦（ご放念）ください」と添えます。',
   },
   {
     id: 'email-023',
@@ -823,7 +823,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先20社へオンラインセミナーの案内メールを一斉配信する場面。',
     prompt: '情報保護と受信者への配慮を両立した最も適切な送信方法は？',
     keigoTag: 'business',
-    keigoDirection: 'BCC送信マナー',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -897,7 +897,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先に本日15時までに確認してほしい発注書の件でメールを送る場面。',
     prompt: '相手が見落とさず、かつ失礼にならない件名の付け方は？',
     keigoTag: 'business',
-    keigoDirection: 'メール件名',
+    keigoDirection: 'ビジネス文書',
     choices: [
       {
         id: 'A',
@@ -934,7 +934,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先と連携しているSlack・Teamsの共有チャンネルで、日中に確認事項を投稿する場面。',
     prompt: 'チャットらしい簡潔さと社外への礼儀を両立した書き出しは？',
     keigoTag: 'business',
-    keigoDirection: '社外チャット',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -944,9 +944,9 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: '〇〇様　いつもお世話になっております。〇〇の件について1点確認させていただけますでしょうか。',
+        text: '〇〇様 いつもお世話になっております。△△の件について1点ご確認いただけますでしょうか。',
         isCorrect: true,
-        reason: '宛名＋簡潔な挨拶＋本題の要点を端的に伝える、社外チャットの最もスマートな書き出しです。',
+        reason: '宛名＋簡潔な挨拶＋本題の要点を端的に伝え、丁寧な依頼形「ご確認いただけますでしょうか」で結ぶ社外チャットの模範表現です。',
       },
       {
         id: 'C',
@@ -971,13 +971,13 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先からビジネスチャットで仕様の問い合わせが来たが、社内確認に半日ほどかかる場面。',
     prompt: '相手を待たせないための一次返信（即レス配慮）として最も適切なのは？',
     keigoTag: 'business',
-    keigoDirection: 'チャット一次対応',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
-        text: '回答が揃うまで既読のまま反応せず、半日後にまとめて返事をする。',
+        text: 'わかりました！確認できたらあとで送りますね。',
         isCorrect: false,
-        reason: 'チャットでの長時間無反応は「見落とされたのでは」と相手を不安にさせます。',
+        reason: '「わかりました！」や「あとで」は取引先向けとして軽すぎ、対応時期も曖昧で不安を与えます。',
       },
       {
         id: 'B',
@@ -1008,7 +1008,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先の担当者から共有チャットで「修正データをアップしました。ご確認ください」と連絡が来た場面。',
     prompt: '社外チャットでの絵文字リアクション（スタンプ）の使い方として最も適切なのは？',
     keigoTag: 'business',
-    keigoDirection: 'チャットマナー',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -1045,7 +1045,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先との共有チャットで、定時後（19時過ぎ）に急ぎではない共有事項を投稿したい場面。',
     prompt: '相手の通知負担に配慮した最もスマートな対応は？',
     keigoTag: 'cushion',
-    keigoDirection: 'チャット通知配慮',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -1057,11 +1057,11 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         id: 'B',
         text: '冒頭に「夜分遅くに大変ご苦労様です」と添えて「@here」で投稿する。',
         isCorrect: false,
-        reason: '「ご苦労様」が目下向けの誤用であるうえ、急ぎでないのに全体通知を飛ばしています。',
+        reason: '「ご苦労様」が目下向けの誤用であるうえ、急ぎでないのに広範囲への通知（@here）を飛ばしています。',
       },
       {
         id: 'C',
-        text: '翌営業日の朝に送信予約をするか、送る場合はメンションを控え「急ぎませんので、明日以降のご確認で差し支えございません」と添える。',
+        text: '翌営業日の朝に送信予約をするか、送る場合はメンションを控え「急ぎませんので、翌営業日以降のご確認で差し支えございません」と添える。',
         isCorrect: true,
         reason: '送信予約の活用や通知の抑制に加え、即時対応不要であることを明示する模範的な気配りです。',
       },
@@ -1072,7 +1072,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '返信不要と言いつつ営業時間外の作業を強いており、相手への配慮を欠いています。',
       },
     ],
-    takeaway: 'チャットは即時通知が届くツール。時間外の非緊急連絡は「送信予約」か「明日以降で差し支えございません」を徹底します。',
+    takeaway: 'チャットは即時通知が届くツールです。時間外の非緊急連絡は「送信予約」か「翌営業日以降で差し支えございません」を徹底します。',
   },
   {
     id: 'email-030',
@@ -1082,7 +1082,7 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
     situation: '取引先から届いた資料を受け取り、感謝と受領報告をメールで返信する場面。',
     prompt: '書き言葉のルール（「貴社」と「御社」）や敬語をすべて正しく使えている文はどれ？',
     keigoTag: 'kenjougo',
-    keigoDirection: '書き言葉・謙譲語',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -1109,6 +1109,6 @@ export const EMAIL_CHAT_QUESTIONS: Question[] = [
         reason: '書き言葉「貴社」・謙譲語「拝受いたしました」・「取り急ぎ」を避けた「まずは御礼申し上げます」がすべて完璧です。',
       },
     ],
-    takeaway: '書き言葉は「貴社」（話し言葉は「御社」）。自分の動作は「拝受いたしました」、結びは「取り急ぎ」を避け「まずは御礼申し上げます」。',
+    takeaway: '書き言葉は「貴社」（話し言葉は「御社」）、自分の動作は「拝受いたしました」、結びは「取り急ぎ」を避けて「まずは御礼申し上げます」と使います。',
   },
 ];

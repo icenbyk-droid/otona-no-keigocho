@@ -36,7 +36,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「お〜する」は謙譲語。「お聞かせください」が正しい形です。',
       },
     ],
-    takeaway: '日程調整は「ご都合はいかがでしょうか」「ご都合のよろしい日時をお知らせください」。',
+    takeaway: '日程調整では「ご都合はいかがでしょうか」「ご都合のよろしい日時をお知らせください」と尋ねます。',
   },
   {
     id: 'sales-002',
@@ -46,25 +46,25 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '商談中、クライアントの予算感や課題を丁寧にヒアリングしたい場面。',
     prompt: '「予算はいくらですか？」を品よく尋ねる表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋謙譲',
+    keigoDirection: 'クッション言葉',
     choices: [
       {
         id: 'A',
-        text: '差し支えなければ、ご予算感を伺ってもよろしいでしょうか。',
+        text: '差し支えなければ、ご予算の目安を伺ってもよろしいでしょうか。',
         isCorrect: true,
-        reason: '「差し支えなければ」で心理的負担を下げつつ、謙譲語「伺う」で礼儀正しく聞けています。',
+        reason: '「差し支えなければ」で心理的負担を下げつつ、「ご予算の目安」と謙譲語「伺う」で礼儀正しく聞けています。',
       },
       {
         id: 'B',
         text: '参考までに、いくらくらい出せますでしょうか。',
         isCorrect: false,
-        reason: '「参考までに」「出せますか」は品格を欠き、商談の信頼感を損ねます。',
+        reason: '「参考までに」「出せますでしょうか」は品格を欠き、商談の信頼感を損ねます。',
       },
       {
         id: 'C',
         text: 'ご予算をお伺いさせていただきたいです。',
         isCorrect: false,
-        reason: '「お伺い」＋「させていただく」は過剰な二重敬語・冗長表現です。',
+        reason: '「お伺い」＋「させていただく」は謙譲表現が重複した過剰・冗長な表現です。',
       },
       {
         id: 'D',
@@ -73,7 +73,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「お〜になる」＋「られる」の二重敬語になっています。',
       },
     ],
-    takeaway: '聞きづらいことには「差し支えなければ／もしよろしければ」＋「伺えますでしょうか」。',
+    takeaway: '聞きづらいことには「差し支えなければ／もしよろしければ」＋「伺ってもよろしいでしょうか」を使います。',
   },
   {
     id: 'sales-003',
@@ -101,7 +101,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'C',
         text: 'ぜひご検討いただきたく存じ上げます。',
         isCorrect: false,
-        reason: '「存じ上げる」は人に対して使う謙譲語。自分の考えは「存じます」が正解です。',
+        reason: '「存じ上げる」は人や相手に関わる事柄を「知る」謙譲語です。自分の考えには「存じます」を使います。',
       },
       {
         id: 'D',
@@ -110,7 +110,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「〜されるよう」はやや上から目線・指示的に響きます。',
       },
     ],
-    takeaway: '自分の思いを結ぶときは「〜たく存じます」（「存じ上げます」は人を知るとき専用）。',
+    takeaway: '提案後の結びは「ぜひご検討のほど、よろしくお願いいたします」が自然です。自分の思いを結ぶ際は「〜たく存じます」（「存じ上げる」は「思う」には不可）を使います。',
   },
   {
     id: 'sales-004',
@@ -120,7 +120,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '取引先から値引き交渉を受けたが、品質維持のため定価での契約をお願いする場面。',
     prompt: '代替案も示しつつ丁寧に意向を伝える表現として最適なのは？',
     keigoTag: 'cushion',
-    keigoDirection: '交渉・婉曲表現',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
@@ -130,7 +130,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'ご期待に沿えず恐縮ですが、価格の変更はいたしかねます。代わりに機能構成の見直しをご提案できますでしょうか。',
+        text: 'ご期待に沿えず恐縮ですが、価格の変更はいたしかねます。代わりに機能構成の見直しをご提案いたしましょうか。',
         isCorrect: true,
         reason: 'クッション言葉＋「いたしかねます」＋代替案の提示で、誠意とプロ意識が両立しています。',
       },
@@ -138,7 +138,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'C',
         text: 'せっかくのご相談ですが、値下げはお断りさせていただきます。',
         isCorrect: false,
-        reason: '「せっかくですが」は上から目線に響くことがあり、「お断り」も直接的すぎます。',
+        reason: '「せっかくのご相談ですが」は上から目線に響くことがあり、「お断り」も直接的すぎます。',
       },
       {
         id: 'D',
@@ -147,14 +147,14 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「うちも厳しい」は感情的・口語的で、プロフェッショナルな交渉には不向きです。',
       },
     ],
-    takeaway: '価格交渉の断りは「ご期待に沿えず恐縮ですが、〜はいたしかねます」＋代替案提示が鉄則。',
+    takeaway: '価格交渉の断りは「ご期待に沿えず恐縮ですが、〜はいたしかねます」に代替案を添えるのが鉄則です。',
   },
   {
     id: 'sales-005',
     categoryId: 'sales_negotiation',
     isPremium: true,
     difficulty: 2,
-    situation: '商談の場で、取引先から紹介された新規パートナーへ感謝を伝える場面。',
+    situation: '取引先から新規パートナーを紹介され、紹介元の取引先へ感謝を伝える場面。',
     prompt: '「ご紹介ありがとうございます」をワンランク上の表現にするなら？',
     keigoTag: 'kenjougo',
     keigoDirection: '自分↓（謙譲語）',
@@ -181,10 +181,10 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'D',
         text: 'ご紹介くださり、誠に恐縮いたします。',
         isCorrect: false,
-        reason: '「恐縮です」は主に申し訳なさや遠慮を表す語。純粋な感謝には「御礼申し上げます」が適切です。',
+        reason: '「恐縮です」は主に申し訳なさや遠慮を表す語であり、「恐縮いたします」という形も不自然です。純粋な感謝には「御礼申し上げます」が適切です。',
       },
     ],
-    takeaway: '「お・ご〜していただく」は冗長。「ご紹介いただく」「ご確認いただく」とすっきり言います。',
+    takeaway: '紹介への深い感謝は「貴重なご縁を頂戴し、心より御礼申し上げます」と伝え、「ご紹介していただく」のような冗長表現は避けます。',
   },
   {
     id: 'sales-006',
@@ -221,7 +221,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「お借りする」＋「させていただく」は過剰で冗長な印象を与えます。',
       },
     ],
-    takeaway: 'アポ打診では「お時間を頂戴できますでしょうか」「お時間をいただけますでしょうか」が定番。',
+    takeaway: 'アポ打診では「お時間を頂戴できますでしょうか」「お時間をいただけますでしょうか」が定番です。',
   },
   {
     id: 'sales-007',
@@ -231,7 +231,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '取引先を訪問し、商談の冒頭で時間を作ってもらったことへの感謝を述べる場面。',
     prompt: '商談開始時の第一声として最もふさわしい挨拶は？',
     keigoTag: 'business',
-    keigoDirection: '商談マナー・慣用',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -253,12 +253,12 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: '本日はお忙しい中、お時間をいただき誠に恐縮でございます。',
+        text: '本日はお忙しい中、お時間をいただき大変すみませんでした。',
         isCorrect: false,
-        reason: '「恐縮」は申し訳なさや遠慮が前面に出ます。商談冒頭は素直に感謝を述べるほうが好印象です。',
+        reason: '感謝を伝える場面で日常的な謝罪語「すみませんでした」を使うのは不適切です。',
       },
     ],
-    takeaway: '商談の冒頭は「本日はご多忙のところ、お時間を頂戴し誠にありがとうございます」で信頼をつかむ。',
+    takeaway: '商談の冒頭は「本日はご多忙のところ、お時間を頂戴し誠にありがとうございます」で信頼をつかみます。',
   },
   {
     id: 'sales-008',
@@ -268,7 +268,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '確定していた商談日時について、自社の急な都合により日程変更（リスケジュール）をお願いする場面。',
     prompt: '誠意あるお詫びと代替案を添えて日程変更を依頼する最適な表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋依頼',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -290,12 +290,12 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: '誠に勝手なお願いで恐縮ですが、別日程にて再調整いただくことは可能でしょうか。候補日を3点お送りいたします。',
+        text: '誠に勝手なお願いで恐縮ですが、別日程にて再調整いただくことは可能でしょうか。候補日を3日程お送りいたします。',
         isCorrect: true,
         reason: '非を認めるクッション言葉に丁寧な打診と候補日提示を添えた、相手の手間を減らす模範表現です。',
       },
     ],
-    takeaway: '自社都合のリスケは「誠に勝手なお願いで恐縮ですが」＋「再調整は可能でしょうか」＋代替候補日の提示が鉄則。',
+    takeaway: '自社都合のリスケは「誠に勝手なお願いで恐縮ですが」に丁寧な打診と代替候補日の提示を添えるのが鉄則です。',
   },
   {
     id: 'sales-009',
@@ -332,7 +332,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「ちゃんと」は口語的でカジュアルすぎ、「見えていらっしゃる」も不自然な表現です。',
       },
     ],
-    takeaway: 'オンライン商談の画面確認は「画面は問題なくご覧いただけますでしょうか」が簡潔で美しい。',
+    takeaway: 'オンライン商談の画面確認は「画面は問題なくご覧いただけますでしょうか」が簡潔で自然です。',
   },
   {
     id: 'sales-010',
@@ -341,8 +341,8 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     difficulty: 1,
     situation: '初回商談で、クライアントが現在抱えている業務上の課題をヒアリングする場面。',
     prompt: '「今の課題や困っていることを教えてください」を品よく尋ねる表現は？',
-    keigoTag: 'kenjougo',
-    keigoDirection: '自分↓（謙譲語）',
+    keigoTag: 'cushion',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -369,7 +369,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: 'クッション言葉「差し支えない範囲で」で心理的ハードルを下げつつ、丁寧にヒアリングできています。',
       },
     ],
-    takeaway: 'ヒアリング時は「差し支えない範囲で〜をお聞かせいただけますでしょうか」で安心感を与える。',
+    takeaway: 'ヒアリング時は「差し支えない範囲で〜をお聞かせいただけますでしょうか」で安心感を与えます。',
   },
   {
     id: 'sales-011',
@@ -379,7 +379,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '商談が進み、提案の精度を高めるために先方の社内決裁フローや関係者を把握したい場面。',
     prompt: '担当者のプライドを傷つけずに「誰が決裁権を持っていますか？」と尋ねる表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋配慮',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -389,7 +389,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'ご提案を最適な形にするため、差し支えなければ御社でのご検討体制を伺えますでしょうか。',
+        text: 'ご提案を最適な形にするため、差し支えなければ御社でのご検討体制を伺ってもよろしいでしょうか。',
         isCorrect: true,
         reason: '顧客メリットとなる理由を添え、「ご検討体制」と表現することで角を立てずに把握できます。',
       },
@@ -403,10 +403,10 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'D',
         text: '社内承認を通すために、上長の方のお名前を教えてもらえますでしょうか。',
         isCorrect: false,
-        reason: '「教えてもらえますか」は口語的で、担当者を飛び越えようとする警戒心を与えかねません。',
+        reason: '「教えてもらえますでしょうか」は口語的で、担当者を飛び越えようとする警戒心を与えかねません。',
       },
     ],
-    takeaway: '決裁権の確認は目的を添え、「ご検討体制」や「ご承認までの流れ」と表現するのがプロ。',
+    takeaway: '決裁権の確認は目的を添え、「ご検討体制」や「ご承認までの流れ」と表現するのがスマートです。',
   },
   {
     id: 'sales-012',
@@ -443,7 +443,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「お〜していただく」は冗長な誤用であり、「いつまでに導入したいか」もぶっきらぼうです。',
       },
     ],
-    takeaway: '導入時期の確認は「お考えのスケジュールはございますでしょうか」「目安はございますでしょうか」がスマート。',
+    takeaway: '導入時期の確認は「お考えのスケジュールはございますでしょうか」「目安はございますでしょうか」と尋ねます。',
   },
   {
     id: 'sales-013',
@@ -453,7 +453,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: 'ヒアリングを終え、自社サービスの提案資料を使ってプレゼンテーションを始める場面。',
     prompt: '「それでは、資料をもとにご提案を説明します」を最も端正に言うなら？',
     keigoTag: 'teichougo',
-    keigoDirection: '自分↓（謙譲語・丁重語）',
+    keigoDirection: '丁重語',
     choices: [
       {
         id: 'A',
@@ -480,7 +480,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '相手には「ご覧いただく」、自分には謙譲語＋丁重語「ご説明いたします」を使った端正な導入です。',
       },
     ],
-    takeaway: 'プレゼン開始は「ご説明させていただきます」より「ご説明いたします」のほうが簡潔で知的に響く。',
+    takeaway: 'プレゼン開始は「ご説明させていただきます」より「ご説明いたします」のほうが簡潔で知的に響きます。',
   },
   {
     id: 'sales-014',
@@ -490,7 +490,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '商談中、クライアントから「A社のサービスのほうが機能が多そうですが、どう違いますか？」と質問された場面。',
     prompt: '競合他社を貶めず、品格を保ちながら自社の強みを伝える最適な切り返しは？',
     keigoTag: 'business',
-    keigoDirection: 'ビジネス慣用・交渉',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -500,7 +500,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'A社様も素晴らしいサービスと存じます。そのうえで、弊社は導入後の定着支援と操作のシンプルさに強みがございます。',
+        text: 'A社様のサービスも素晴らしいと存じます。そのうえで、弊社は導入後の定着支援と操作のシンプルさに強みがございます。',
         isCorrect: true,
         reason: '競合への敬意を示したうえで自社の強みに焦点を移す、信頼感の高いB2B営業の王道対応です。',
       },
@@ -514,10 +514,10 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'D',
         text: '他社様の製品のことは存じ上げませんが、弊社は機能が厳選されておりましておすすめです。',
         isCorrect: false,
-        reason: '「存じ上げる」は人に対して使う謙譲語であり、製品には誤用。「おすすめ」も商談には軽すぎます。',
+        reason: '製品の知識に「存じ上げる」を使うのはやや不自然（「存じませんが」が自然）で、「おすすめ」も商談には軽すぎます。',
       },
     ],
-    takeaway: '競合比較では「〇〇社様も素晴らしいサービスと存じます。そのうえで弊社は〜」と敬意と差別化を両立する。',
+    takeaway: '競合比較では「〇〇社様のサービスも素晴らしいと存じます。そのうえで弊社は〜」と敬意と差別化を両立します。',
   },
   {
     id: 'sales-015',
@@ -554,7 +554,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「ご覧になる」＋「られる」の二重敬語に「〜てみる」が重なり、不自然な表現です。',
       },
     ],
-    takeaway: 'デモ案内では「実際の画面をご覧いただけますでしょうか」「ぜひ操作をお試しください」が上品。',
+    takeaway: 'デモ案内では「実際の画面をご覧いただけますでしょうか」「ぜひ操作をお試しください」が上品です。',
   },
   {
     id: 'sales-016',
@@ -564,11 +564,11 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '商談中、セキュリティ仕様に関する専門的な質問を受けたが、その場では正確な回答ができない場面。',
     prompt: '誠実に持ち帰りを伝え、期日を約束する最も信頼感の高い表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '自分↓（丁重語・誠実対応）',
+    keigoDirection: '丁重語',
     choices: [
       {
         id: 'A',
-        text: 'あいにく私では分かりかねますので、また後日ご連絡いたします。',
+        text: 'あいにく私ではわかりかねますので、また後日ご連絡いたします。',
         isCorrect: false,
         reason: '「また後日」では回答期限が曖昧で、誠実さやスピード感に欠ける印象を与えます。',
       },
@@ -591,7 +591,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「〜させていただく」が連続して冗長なうえ、「わかり次第」では期限が不明確です。',
       },
     ],
-    takeaway: '即答できない質問は「正確な情報をお伝えしたく存じますので、確認のうえ〇日までにご回答いたします」。',
+    takeaway: '即答できない質問は「正確な情報をお伝えしたく存じますので、確認のうえ〇日までにご回答いたします」と伝えます。',
   },
   {
     id: 'sales-017',
@@ -628,7 +628,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '自分の動作には謙譲表現「お持ちいたしました」、相手への依頼には「ご確認いただけますでしょうか」と完璧です。',
       },
     ],
-    takeaway: '自分が持参するときは「お持ちいたしました／持参いたしました」（「ご持参」は自分の動作にはNG）。',
+    takeaway: '自分が持参するときは「お持ちいたしました」「持参いたしました」と言い、「ご持参」は使いません。',
   },
   {
     id: 'sales-018',
@@ -638,7 +638,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '原材料費や運用コストの高騰に伴い、長年の取引先へ来期からの価格改定（値上げ）をお願いする場面。',
     prompt: '誠意と背景を伝えつつ、価格改定への理解を求める最適な表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋依頼',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -665,7 +665,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「ご苦労様」は目下への労いであり、理解を求める場面では完全な誤用です。',
       },
     ],
-    takeaway: '価格改定のお願いは「大変心苦しいご案内ではございますが」＋正当な理由＋「何卒ご理解賜りますようお願い申し上げます」。',
+    takeaway: '価格改定のお願いは「大変心苦しいご案内ではございますが」に正当な理由を添え、「何卒ご理解賜りますようお願い申し上げます」と結びます。',
   },
   {
     id: 'sales-019',
@@ -675,11 +675,11 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: 'クライアントの希望納期がタイトだが、先方からの資料共有が早まれば対応できる見込みがあり、条件をすり合わせる場面。',
     prompt: '協力姿勢を示しつつ、先方からの資料共有期限をお願いする表現として最適なのは？',
     keigoTag: 'cushion',
-    keigoDirection: '交渉・クッション言葉',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
-        text: 'ご希望の納期に合わせるには、今週金曜までに資料を出してもらわないと無理です。',
+        text: 'ご希望の納期に合わせるには、今週金曜日までに資料を出してもらわないと無理です。',
         isCorrect: false,
         reason: '「出してもらわないと無理」は高圧的かつ口語的で、交渉の空気を悪化させます。',
       },
@@ -691,18 +691,18 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: '納期は厳しいのですが、今週金曜までに資料をご送付していただければなんとかいたします。',
+        text: '納期は厳しいのですが、今週金曜日までに資料をご送付していただければなんとかいたします。',
         isCorrect: false,
         reason: '「なんとかいたします」は品質への不安を与え、「ご送付していただく」も冗長です。',
       },
       {
         id: 'D',
-        text: 'ご希望の納期は承知いたしました。なお、今週金曜までに資料のご提出を厳守願います。',
+        text: 'ご希望の納期は承知いたしました。なお、今週金曜日までに資料のご提出を厳守願います。',
         isCorrect: false,
         reason: '「厳守願います」は取引先に対して命令的・高圧的に響きます。',
       },
     ],
-    takeaway: '納期交渉は「ご希望にお応えできるよう調整いたします。つきましては〜可能でしょうか」と協力姿勢から入る。',
+    takeaway: '納期交渉は「ご希望にお応えできるよう調整いたします。つきましては〜可能でしょうか」と協力姿勢から入ります。',
   },
   {
     id: 'sales-020',
@@ -712,7 +712,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '受注前の最終段階で、基本契約書のドラフトをクライアントの法務部門へ確認してもらう場面。',
     prompt: '修正希望があれば遠慮なく伝えてほしい旨を添える、最も洗練された表現は？',
     keigoTag: 'business',
-    keigoDirection: 'ビジネス慣用・契約交渉',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -739,7 +739,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '「ご拝見」は謙譲語「拝見」に「ご」をつけた誤用であり、相手には使えません。',
       },
     ],
-    takeaway: '契約ドラフト共有時は「ご要望やご不明点がございましたら、なんなりとお申し付けください」が上品。',
+    takeaway: '契約ドラフト共有時は「ご要望やご不明点がございましたら、なんなりとお申し付けください」と添えます。',
   },
   {
     id: 'sales-021',
@@ -749,7 +749,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: '年度末の特別キャンペーン条件を適用した見積書について、発注期限を角を立てずに伝えたい場面。',
     prompt: '「今月末までにご発注いただけないと、この価格は適用できません」を品よく伝える表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋婉曲',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
@@ -776,7 +776,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: 'クッション言葉で和らげつつ期限を明示し、「お含みおきいただけますと幸いです」で押しつけ感を消しています。',
       },
     ],
-    takeaway: '期限の伝達は「恐れ入りますが〜までとなっております。お含みおきいただけますと幸いです」がスマート。',
+    takeaway: '期限の伝達は「恐れ入りますが〜までとなっております。お含みおきいただけますと幸いです」と伝えます。',
   },
   {
     id: 'sales-022',
@@ -804,7 +804,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'C',
         text: 'このたびはご発注くださり、誠にありがたく存じ上げます。精一杯頑張らせていただきます。',
         isCorrect: false,
-        reason: '「存じ上げる」は人に対して使う謙譲語であり誤用。「頑張らせていただきます」もやや稚拙です。',
+        reason: '「存じ上げる」は人や相手に関わる事柄を「知る」謙譲語のため、「思う」の意味には「存じます」が正解です。「頑張らせていただきます」もやや稚拙です。',
       },
       {
         id: 'D',
@@ -813,7 +813,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         reason: '受注のお礼に「恐縮」だけでは遠慮が前面に出ます。まずは明確に「御礼申し上げます」と感謝を表すのが適切です。',
       },
     ],
-    takeaway: '受注のお礼は「ご発注（ご採用）を賜り、心より御礼申し上げます。ご期待に沿えるよう努めてまいります」。',
+    takeaway: '受注のお礼は「ご発注（ご採用）を賜り、心より御礼申し上げます。ご期待に沿えるよう努めてまいります」と伝えます。',
   },
   {
     id: 'sales-023',
@@ -823,7 +823,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     situation: 'コンペの結果、他社が採用となり見送り（失注）の連絡をクライアントから受けた場面。',
     prompt: '落胆を見せず感謝を伝え、将来の再提案につなげる最も品格ある返信は？',
     keigoTag: 'business',
-    keigoDirection: 'ビジネス慣用・関係維持',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -839,7 +839,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: 'ご丁寧にご連絡いただき、誠にありがとうございます。このたびはご期待に沿えず力不足を痛感しておりますが、またお役に立てる機会がございましたら、ぜひお声がけいただけますと幸いです。',
+        text: 'ご連絡いただき誠にありがとうございます。力不足で恐縮ですが、またお役に立てる機会がございましたらお声がけください。',
         isCorrect: true,
         reason: '結果連絡への感謝、謙虚な受け止め、将来の前向きな関係維持を過不足なく表現した一流の対応です。',
       },
@@ -847,26 +847,26 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'D',
         text: 'ご連絡ありがとうございます。次回は必ずご採用いただけるよう、もっとお値引きも検討いたします。',
         isCorrect: false,
-        reason: '失注直後に安易な値引きを口にすると、これまでの見積の信頼性自体を損ねます。',
+        reason: '失注直後に安易な値引きを口にすると、これまでの見積もりの信頼性自体を損ねます。',
       },
     ],
-    takeaway: '失注時こそ営業の品格が出る。感謝＋謙虚な受け止め＋「またお役に立てる機会がございましたら」で次につなぐ。',
+    takeaway: '失注時こそ営業の品格が出ます。感謝と謙虚な受け止めに加え、「またお役に立てる機会がございましたら」で次につなげます。',
   },
   {
     id: 'sales-024',
     categoryId: 'sales_negotiation',
     isPremium: true,
     difficulty: 3,
-    situation: '導入後の満足度が高い既存クライアントに対し、社内の他部署への紹介をさりげなく打診したい場面。',
+    situation: '導入後の満足度が高い既存クライアントに対し、先方社内の他部署への紹介をさりげなく打診したい場面。',
     prompt: '相手にプレッシャーをかけずに紹介をお願いする最適な表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋依頼',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
         text: 'もしよろしければ、同じ課題をお持ちの他部署様をぜひご紹介してください。',
         isCorrect: false,
-        reason: '「ご紹介してください」は謙譲語の形を依頼に用いた誤用です。「ご紹介ください」が正しい形です。',
+        reason: '「ご紹介してください」は誤用（「ご紹介ください」が正解）であり、部署名に「様」をつけるのも不適切です。',
       },
       {
         id: 'B',
@@ -878,16 +878,16 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'C',
         text: '大変恐縮ですが、新規開拓を強化しておりまして、他部署様をおつなぎいただけませんでしょうか。',
         isCorrect: false,
-        reason: '「新規開拓を強化している」という自社都合を前面に出すと、相手の負担感が高まります。',
+        reason: '「新規開拓を強化している」と自社都合を前面に出すと負担感が増し、部署名に「様」をつけるのも不適切です。',
       },
       {
         id: 'D',
-        text: '大変恐縮なお願いではございますが、もし同様の課題をお持ちの他部署のご担当者様がいらっしゃいましたら、お引き合わせいただけますと幸いです。',
+        text: '恐縮ですが、もし同様の課題をお持ちの他部署のご担当者様がいらっしゃいましたら、お引き合わせいただけますと幸いです。',
         isCorrect: true,
         reason: '丁寧なクッション言葉と「もし〜いらっしゃいましたら」「お引き合わせいただけますと幸いです」で、負担をかけない上品な依頼です。',
       },
     ],
-    takeaway: '紹介依頼は自社都合を避け、「もし同様の課題をお持ちの方がいらっしゃいましたら、お引き合わせいただけますと幸いです」。',
+    takeaway: '紹介依頼は自社都合を避け、「もし同様の課題をお持ちの方がいらっしゃいましたら、お引き合わせいただけますと幸いです」と添えます。',
   },
   {
     id: 'sales-025',
@@ -896,8 +896,8 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
     difficulty: 2,
     situation: '既存サービスを順調に活用しているクライアントの定例会で、上位プランや追加オプションを提案する場面。',
     prompt: '押し売り感を避け、顧客の成果向上の視点から上位プランを提案する表現は？',
-    keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（尊敬語・提案）',
+    keigoTag: 'business',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -913,7 +913,7 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: '現在のご活用状況を踏まえますと、さらに業務効率を高めていただける上位プランもございます。よろしければ概要をご案内いたしましょうか。',
+        text: 'ご活用状況を踏まえますと、さらに業務効率を高めていただける上位プランもございます。概要をご案内いたしましょうか。',
         isCorrect: true,
         reason: '顧客の活用状況とメリットを起点にし、「ご案内いたしましょうか」と相手の選択に委ねるスマートな提案です。',
       },
@@ -921,9 +921,9 @@ export const SALES_NEGOTIATION_QUESTIONS: Question[] = [
         id: 'D',
         text: '上位プランをご検討になられますと、さらに効果が出ますのでぜひご導入いただければと存じ上げます。',
         isCorrect: false,
-        reason: '「ご検討になられる」の二重敬語と、物事に「存じ上げる」を使う誤用が重なっています。',
+        reason: '「ご検討になられる」の二重敬語と、「思う」の意味に「存じ上げる」を使う誤用（「存じます」が正解）が重なっています。',
       },
     ],
-    takeaway: 'アップセル・クロスセルは「さらに効果を高めていただける〜もございます。ご案内いたしましょうか」と顧客メリット起点で。',
+    takeaway: 'アップセル・クロスセルは「さらに効果を高めていただける〜もございます。ご案内いたしましょうか」と顧客メリット起点で提案します。',
   },
 ];

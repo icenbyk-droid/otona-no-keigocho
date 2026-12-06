@@ -12,7 +12,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先からの急な納期短縮の依頼を、角を立てずに断る場面。',
     prompt: '誠意を保ちつつ、対応できない旨を明確に伝える表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉＋婉曲',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
@@ -39,7 +39,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「ご遠慮願います」は禁止・制止のニュアンスが強く、相手への依頼断りには失礼です。',
       },
     ],
-    takeaway: '断りの基本は「恐れ入りますが／あいにくですが」＋「〜いたしかねます／〜かねます」。',
+    takeaway: '断りの基本は「恐れ入りますが／あいにくですが」＋「〜いたしかねます／〜かねます」です。',
   },
   {
     id: 'apology-002',
@@ -49,7 +49,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: 'こちらの手違いで、取引先に誤った金額の請求書を送ってしまった場面。',
     prompt: '重大なミスに対する謝罪の表現として最も適切なのは？',
     keigoTag: 'kenjougo',
-    keigoDirection: '謝罪・謙譲語',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -76,7 +76,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '謝罪に「させていただく」を使うと他人事・言い訳がましく聞こえるため避けるべきです。',
       },
     ],
-    takeaway: '深い謝罪には「誠に申し訳ございません」「深くお詫び申し上げます」。「させていただく」はNG。',
+    takeaway: '深い謝罪には「誠に申し訳ございません」「深くお詫び申し上げます」を使います。「させていただく」は避けましょう。',
   },
   {
     id: 'apology-003',
@@ -113,7 +113,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「失礼を承知で」と言いながら直接否定すると、むしろ高圧的に響きます。',
       },
     ],
-    takeaway: '相手の誤りを指摘するときは「私の説明不足で恐縮ですが」「認識に相違があるようです」がスマート。',
+    takeaway: '相手の誤りを指摘するときは「私の説明不足で恐縮ですが」「認識に相違があるようです」がスマートです。',
   },
   {
     id: 'apology-004',
@@ -123,7 +123,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先からの会食の誘いを、先約があるため丁重に辞退する場面。',
     prompt: '次の機会にもつながる好印象な断り方は？',
     keigoTag: 'cushion',
-    keigoDirection: '辞退・配慮',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -135,7 +135,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'B',
         text: 'お誘いいただき大変光栄ですが、あいにく先約がございまして、今回は見送らせていただけますでしょうか。',
         isCorrect: false,
-        reason: '「見送る」は案件検討に多く使い、会食辞退にはやや硬い印象です。',
+        reason: '「見送る」は案件検討に多く使い、会食辞退にはやや硬い印象です。また、次の機会につなげるひとことが欠けています。',
       },
       {
         id: 'C',
@@ -145,9 +145,9 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'お誘いいただき大変光栄でございますが、あいにく先約があり、今回は辞退申し上げます。ぜひまたの機会にお願いいたします。',
+        text: 'お誘いいただき大変光栄ですが、あいにく先約があり今回は伺えません。ぜひまたの機会にお願いいたします。',
         isCorrect: true,
-        reason: '感謝→やむを得ない理由→丁寧な辞退→次回の期待、の4拍子が揃った完璧な返答です。',
+        reason: 'お誘いへの感謝、やむを得ない理由、丁寧な辞退、次回の期待の4点が簡潔に揃った好印象な返答です。',
       },
     ],
     takeaway: '誘いの辞退は「お誘いへの感謝」＋「あいにく〜」＋「ぜひまたの機会に」で印象を下げません。',
@@ -160,7 +160,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '納品遅延のトラブルについて、顧客から強いお叱りを受けている一次対応の場面。',
     prompt: 'まず相手の心情を受け止める第一声として適切なのは？',
     keigoTag: 'business',
-    keigoDirection: 'クレーム一次対応',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -178,7 +178,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'C',
         text: '申し訳ございませんが、今すぐにはわかりかねます。',
         isCorrect: false,
-        reason: '「ですが」と逆接で続けると謝罪が打ち消され、突き放した印象になります。',
+        reason: '「申し訳ございませんが」と逆接で続けると謝罪が打ち消され、突き放した印象になります。',
       },
       {
         id: 'D',
@@ -197,7 +197,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先からの確認メールへの返信が半日ほど遅れてしまった場面（実害のない軽微な遅れ）。',
     prompt: '軽微な遅れに対する謝罪として、重すぎず軽すぎない最も適切な表現は？',
     keigoTag: 'business',
-    keigoDirection: '謝罪の軽重使い分け',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -224,7 +224,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '逆接の「が」でつなぐと謝罪の気持ちが弱まり、開き直った印象を与えかねません。',
       },
     ],
-    takeaway: '謝罪は事態の軽重に合わせるのが鉄則。軽微な遅れは「お返事が遅くなり、大変申し訳ございません」で簡潔に。',
+    takeaway: '謝罪は事態の軽重に合わせるのが鉄則です。軽微な遅れは「お返事が遅くなり、大変申し訳ございません」と簡潔に伝えます。',
   },
   {
     id: 'apology-007',
@@ -234,11 +234,11 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '別案件の資料を誤って取引先にメール添付して送信してしまった場面。',
     prompt: '誤送信を深く詫びつつ、メールの破棄を丁重にお願いする表現は？',
     keigoTag: 'business',
-    keigoDirection: '重大ミス・誤送信対応',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
-        text: '誤った資料をお送りしてしまい、誠に申し訳ございません。大変お手数をおかけし恐縮ですが、先ほどのメールは破棄いただけますでしょうか。',
+        text: '誤った資料をお送りしてしまい、誠に申し訳ございません。大変お手数をおかけし恐縮ですが、先ほどのメールは破棄していただけますでしょうか。',
         isCorrect: true,
         reason: '明確な謝罪に続き、クッション言葉を添えて丁重に破棄を依頼する模範的な誤送信対応です。',
       },
@@ -261,7 +261,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '謝罪に「させていただく」は誤用であり、「至急削除」も相手への配慮が足りません。',
       },
     ],
-    takeaway: '誤送信時は「誠に申し訳ございません」と詫び、「お手数をおかけし恐縮ですが、破棄いただけますでしょうか」と依頼します。',
+    takeaway: '誤送信時は「誠に申し訳ございません」と詫び、「お手数をおかけし恐縮ですが、破棄していただけますでしょうか」と依頼します。',
   },
   {
     id: 'apology-008',
@@ -270,8 +270,8 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     difficulty: 3,
     situation: '自社提供システムの障害により、クライアントの業務が数時間停止した後の正式なお詫びメールの結び。',
     prompt: '重大なトラブルの結びとして、再発防止への覚悟を誠実に伝える表現は？',
-    keigoTag: 'kenjougo',
-    keigoDirection: '重大障害・再発防止',
+    keigoTag: 'teichougo',
+    keigoDirection: '丁重語',
     choices: [
       {
         id: 'A',
@@ -308,7 +308,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '納入品の一部に不良が見つかり、取引先へ正式なお詫びの言葉を述べる場面。',
     prompt: '文化庁『敬語の指針』の観点からも、謝罪として最も適切な表現は？',
     keigoTag: 'kenjougo',
-    keigoDirection: '謝罪NG・させていただく',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -335,7 +335,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「存じ上げる」は人に対して使う謙譲語（気持ちには「存じます」）。また不良品謝罪には軽すぎます。',
       },
     ],
-    takeaway: '謝罪に「〜させていただく」はNG。「心よりお詫び申し上げます」「深くお詫びいたします」が正解です。',
+    takeaway: '謝罪に「〜させていただく」は使えません。「心よりお詫び申し上げます」「深くお詫びいたします」が正解です。',
   },
   {
     id: 'apology-010',
@@ -345,7 +345,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: 'こちらの発注入力ミスで納品が遅れることを取引先に連絡する場面。',
     prompt: '謝罪の誠意を損なわずに、現在の対応状況を続ける正しい文のつなぎ方は？',
     keigoTag: 'business',
-    keigoDirection: '謝罪NG・逆接の回避',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -372,7 +372,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「ただ〜」「ご安心ください」は遅延による相手の負担を軽く見ている印象を与え危険です。',
       },
     ],
-    takeaway: '謝罪のあとに逆接の「ですが／が」をつなぐのは厳禁。謝罪は必ず句点「。」で言い切ります。',
+    takeaway: '謝罪のあとに逆接の「ですが／が」をつなぐのは厳禁です。謝罪は必ず句点「。」で言い切ります。',
   },
   {
     id: 'apology-011',
@@ -382,7 +382,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: 'ビジネスメールや口頭で「ご容赦ください」を使う場面を見極める必要がある状況。',
     prompt: '「ご容赦ください」の用法として、ビジネスマナー上最も適切なものはどれ？',
     keigoTag: 'business',
-    keigoDirection: 'ご容赦くださいの用法',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -409,7 +409,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「ご容赦ください」は行き違いや不可抗力、軽微な不便への配慮を添える場面で使うのが適切です。',
       },
     ],
-    takeaway: '「ご容赦ください」は重大ミスの謝罪にはNG。行き違いや軽微な配慮・不可抗力の場面で使います。',
+    takeaway: '「ご容赦ください」は重大ミスの謝罪には使えません。行き違いや軽微な配慮・不可抗力の場面で使います。',
   },
   {
     id: 'apology-012',
@@ -419,7 +419,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: 'クライアントから契約範囲外（仕様外）の無償カスタマイズを依頼された場面。',
     prompt: '関係を保ちつつ、契約範囲外であることを丁寧に伝えて断る表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '断り方・仕様外対応',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
@@ -431,11 +431,11 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'B',
         text: 'せっかくのご要望ですが、仕様外のためお断りさせていただきます。',
         isCorrect: false,
-        reason: '「せっかくですが」は上から目線に響く恐れがあり、「お断り」も角が立ちやすい表現です。',
+        reason: '「せっかくの〜ですが」は上から目線に響く恐れがあり、「お断り」も角が立ちやすい表現です。',
       },
       {
         id: 'C',
-        text: '恐れ入りますが、そちらのご要望は現行の契約範囲外となるため、無償での対応はいたしかねます。別途お見積りにてご提案いたしましょうか。',
+        text: '恐れ入りますが、そちらのご要望は現行の契約範囲外となるため、無償での対応はいたしかねます。別途お見積もりにてご提案いたしましょうか。',
         isCorrect: true,
         reason: 'クッション言葉＋「いたしかねます」で明確に線引きしつつ、有償提案という代替案を示せています。',
       },
@@ -446,7 +446,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「ご遠慮ください」は禁止・制止の響きが強く、クライアントへの断りには不適切です。',
       },
     ],
-    takeaway: '仕様外の依頼は「恐れ入りますが、〜はいたしかねます」と明確に線引きし、別途見積り等の代替案を添えます。',
+    takeaway: '仕様外の依頼は「恐れ入りますが、〜はいたしかねます」と明確に線引きし、別途見積もり等の代替案を添えます。',
   },
   {
     id: 'apology-013',
@@ -456,7 +456,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '相見積もり（提案コンペ）の結果、今回は見送りとなった企業へ辞退の連絡をする場面。',
     prompt: '相手の労力に敬意を払い、今後の関係も保つ適切な見送り表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '断り方・相見積もり辞退',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -466,7 +466,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'ご多忙のところ詳細なご提案を賜り、誠にありがとうございました。社内にて慎重に検討いたしました結果、誠に恐縮ではございますが、今回は見送ることといたしました。',
+        text: '詳細なご提案を賜り誠にありがとうございました。慎重に検討いたしました結果、恐縮ですが今回は見送ることといたしました。',
         isCorrect: true,
         reason: '提案への感謝→丁寧な検討姿勢→恐縮の意→「見送る」という柔らかな表現で品格ある辞退になります。',
       },
@@ -483,7 +483,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「悪しからずご了承ください」は一方的な通告のニュアンスが強く、取引先には避けるべき表現です。',
       },
     ],
-    takeaway: '相見積もりの辞退は「ご提案への感謝」＋「慎重に検討した結果、今回は見送ることといたしました」が王道。',
+    takeaway: '相見積もりの辞退は「ご提案への感謝」＋「慎重に検討した結果、今回は見送ることといたしました」が王道です。',
   },
   {
     id: 'apology-014',
@@ -493,7 +493,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先の営業担当者から新サービスの導入提案を受けたが、今期の予算が足りず導入できない場面。',
     prompt: '角を立てず、将来の可能性も残して断る表現として最も適切なのは？',
     keigoTag: 'cushion',
-    keigoDirection: '断り方・予算不足',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
@@ -530,11 +530,11 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '新規取引先から提示された支払サイトや最低発注数量が自社規定と合わず、取引を辞退する場面。',
     prompt: '相手を否定せずに条件不一致を伝え、丁寧に辞退する表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '断り方・条件不一致',
+    keigoDirection: 'クッション言葉・婉曲',
     choices: [
       {
         id: 'A',
-        text: 'ご提案いただき誠にありがとうございます。社内で検討いたしましたが、弊社の規定条件と折り合いがつかず、誠に恐縮ながら今回は見合わせることといたしました。',
+        text: 'ご提案ありがとうございます。検討の結果、規定条件と折り合いがつかず、恐縮ながら今回は見合わせることといたしました。',
         isCorrect: true,
         reason: '「折り合いがつかず」「見合わせる」を使うことで、双方の条件差として角を立てずに辞退できます。',
       },
@@ -567,7 +567,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先主催の周年記念イベント・セミナーの招待を受けたが、出張と重なり出席できない場面。',
     prompt: '招待への感謝と盛会への祈念を添えた、最も品格ある欠席の返信は？',
     keigoTag: 'cushion',
-    keigoDirection: '断り方・イベント辞退',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -583,7 +583,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: 'ご案内を賜り誠にありがとうございます。あいにく当日は出張と重なっており、欠席いたします。貴社イベントのご盛会を心よりお祈り申し上げます。',
+        text: 'ご案内を賜り誠にありがとうございます。あいにく当日は出張と重なっており、欠席いたします。イベントのご盛会を心よりお祈り申し上げます。',
         isCorrect: true,
         reason: '感謝→やむを得ない事情→明確な欠席連絡→盛会祈念と、招待辞退の礼儀をすべて満たしています。',
       },
@@ -591,7 +591,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'D',
         text: 'せっかくのお招きですが、先約があり伺うことができません。また次回の開催をお待ちしております。',
         isCorrect: false,
-        reason: '「せっかくですが」は相手によっては上から目線に響くことがあり、盛会を祝う一言も不足しています。',
+        reason: '「せっかくの〜ですが」は相手によっては上から目線に響くことがあり、盛会を祈る一言も不足しています。',
       },
     ],
     takeaway: 'イベント招待の欠席返信には「ご案内を賜り感謝」＋「あいにく〜」＋「ご盛会をお祈り申し上げます」を添えます。',
@@ -604,7 +604,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '業務中に見知らぬ企業から新規営業の電話がかかってきたが、自社には不要なサービスである場面。',
     prompt: '相手の時間を奪わず、自社の品格も保って明確に断る表現は？',
     keigoTag: 'business',
-    keigoDirection: '電話営業の丁寧な断り',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -628,10 +628,10 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'D',
         text: '申し訳ございませんが、担当者が不在なので私にはわかりかねます。',
         isCorrect: false,
-        reason: '不要と分かっているのに曖昧に先延ばしすると、再度の営業電話を招いてしまいます。',
+        reason: '不要とわかっているのに曖昧に先延ばしすると、再度の営業電話を招いてしまいます。',
       },
     ],
-    takeaway: '営業電話の断りは「感謝」＋「あいにく現在予定はございません」＋「恐れ入りますが失礼いたします」で品よく明確に。',
+    takeaway: '営業電話の断りは「感謝」＋「あいにく現在予定はございません」＋「恐れ入りますが失礼いたします」と品よく明確に伝えます。',
   },
   {
     id: 'apology-018',
@@ -641,7 +641,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先の担当者から好意で別プランの紹介を申し出られたが、今は不要なので断る場面。',
     prompt: '「せっかくですが」の落とし穴を避け、好意に感謝しつつ断る表現は？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉・落とし穴',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -657,7 +657,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: 'お気遣いいただき大変ありがたいのですが、あいにく現在は現行プランで運用しているため、今回は見送ります。',
+        text: 'お気遣いいただき大変ありがたいのですが、あいにく現行プランで運用しているため、今回は見送ります。',
         isCorrect: true,
         reason: '「お気遣いいただきありがたい」と好意をまっすぐ受け止め、「あいにく」で柔らかく断れています。',
       },
@@ -668,7 +668,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '「悪しからず」は一方的に理解を求める響きが強く、好意の申し出への返答には不向きです。',
       },
     ],
-    takeaway: '「せっかくですが」は相手を見下す響きになることも。「お気遣いいただきありがたいのですが」に言い換えましょう。',
+    takeaway: '「せっかくですが」は相手を見下す響きになることがあります。「お気遣いいただきありがたいのですが」に言い換えましょう。',
   },
   {
     id: 'apology-019',
@@ -678,7 +678,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '契約手続きのため、取引先の担当者に自社オフィスまで来社をお願いするメールの文面。',
     prompt: '「ご足労」を正しく使った丁寧な依頼表現はどれ？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉・来社依頼',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -705,7 +705,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         reason: '相手に来てもらう労力を気遣う「ご足労をおかけして恐縮ですが」と尊敬語「お越し」が完璧です。',
       },
     ],
-    takeaway: '相手に来てもらう際は「ご足労をおかけして恐縮ですが、お越しいただけますでしょうか」。自分の訪問には使いません。',
+    takeaway: '相手に来てもらう際は「ご足労をおかけして恐縮ですが、お越しいただけますでしょうか」と伝えます。自分の訪問には使いません。',
   },
   {
     id: 'apology-020',
@@ -715,7 +715,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '商談後、先方が導入を見送った背景や社内事情など、やや立ち入った内容を尋ねたい場面。',
     prompt: '相手が答えにくい質問を切り出すクッション言葉として最も適切なのは？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉の使い分け',
+    keigoDirection: 'クッション言葉',
     choices: [
       {
         id: 'A',
@@ -752,7 +752,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '原材料費の高騰により、次期契約からの価格改定（値上げ）を既存クライアントに伝えなければならない場面。',
     prompt: '相手にとって負担となる知らせを切り出す表現として最も適切なのは？',
     keigoTag: 'cushion',
-    keigoDirection: 'クッション言葉・悪い知らせ',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -789,7 +789,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '自社の若手担当者がデータ集計を誤り、クライアントに誤ったレポートを提出したため、上長である自分が謝罪報告する場面。',
     prompt: '社内のミスをクライアントに報告・謝罪する際の言葉遣いとして正しいのは？',
     keigoTag: 'business',
-    keigoDirection: '社内ミスの社外報告',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -813,7 +813,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
         id: 'D',
         text: '担当者のミスではございますが、念のため御社側でも数値をご確認いただきたく存じます。',
         isCorrect: false,
-        reason: '逆接で謝罪を弱めたうえ、確認責任をクライアント側に押し付けており最悪の対応です。',
+        reason: '謝罪すら述べず逆接でつないだうえ、確認責任をクライアント側に押し付けており最悪の対応です。',
       },
     ],
     takeaway: '社内ミスを社外へ報告するときは「個人のせい」にせず、「弊社の確認体制の不備」として組織全体で詫びます。',
@@ -826,7 +826,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '取引先から「先月の合意ではこの機能も無償のはずだ」と指摘されたが、議事録には有償オプションと明記されている場面。',
     prompt: '相手の面子を守りつつ、議事録の事実を伝えて誤解を解く表現は？',
     keigoTag: 'cushion',
-    keigoDirection: '誤解訂正・事実確認',
+    keigoDirection: 'クッション言葉・配慮',
     choices: [
       {
         id: 'A',
@@ -848,7 +848,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: '私の説明が十分でなく恐縮ですが、先月の議事録を確認いたしましたところ、当該機能は有償オプションとして記載がございました。念のため議事録をお送りいたしますので、ご確認いただけますでしょうか。',
+        text: '私の説明が十分でなく恐縮ですが、先月の議事録では有償オプションとなっております。念のため議事録をご確認いただけますでしょうか。',
         isCorrect: true,
         reason: '「説明が十分でなく恐縮ですが」とクッションを置き、客観的な記録を穏やかに共有する理想的な訂正です。',
       },
@@ -863,11 +863,11 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '軽微な配送遅延のお詫び対応中、顧客から「迷惑料として商品代金を全額無料にせよ」と規定を大きく超える要求を受けた場面。',
     prompt: '誠意ある謝罪の姿勢を保ちつつ、規定外の要求を毅然と丁寧に断る表現は？',
     keigoTag: 'business',
-    keigoDirection: 'クレーム・過度な要求の断り',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
-        text: 'このたびのご迷惑につきましては重ねてお詫び申し上げます。一方で、商品代金の全額免除につきましては社内規定上お受けいたしかねます。規定の範囲内で可能な対応をご提案いたしてもよろしいでしょうか。',
+        text: 'ご迷惑につきまして重ねてお詫び申し上げます。全額免除は規定上お受けいたしかねますが、可能な代替案をご提案いたしましょうか。',
         isCorrect: true,
         reason: '落ち度への謝罪と規定外要求の線引きを明確に切り分け、代替案を提示するプロフェッショナルな対応です。',
       },
@@ -900,11 +900,11 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
     situation: '納品予定日の3日前に、製造工程の不具合で納期が2日遅れる見込みであることが判明した場面。',
     prompt: 'クライアントへの第一報として、信頼回復につながる最も適切な報告・謝罪は？',
     keigoTag: 'business',
-    keigoDirection: '納期遅延の早期報告',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
-        text: 'まだ確定ではないのですが、少し納期が遅れるかもしれません。分かり次第またご連絡します。',
+        text: 'まだ確定ではないのですが、少し納期が遅れるかもしれません。わかり次第またご連絡します。',
         isCorrect: false,
         reason: '具体的な見込み日数や対応策がなく、相手を不安にさせたまま時間を浪費してしまいます。',
       },
@@ -916,7 +916,7 @@ export const APOLOGY_REFUSAL_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: '大変申し訳ございません。製造工程の確認において不具合が見つかり、納品が当初予定より2日遅れる見込みとなりました。つきましては、まずは必要分のみ予定通り分納する対応が可能ですが、いかがでしょうか。',
+        text: '大変申し訳ございません。製造不具合により納期が2日遅れる見込みです。まずは必要分のみ予定通り分納可能ですが、いかがでしょうか。',
         isCorrect: true,
         reason: '謝罪→客観的な状況と遅延日数の明示→分納という具体的代替案の提示が揃った模範的な危機報告です。',
       },

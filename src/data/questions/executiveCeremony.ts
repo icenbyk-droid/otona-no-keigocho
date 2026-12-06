@@ -9,7 +9,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先の新社屋落成パーティーに出席し、社長へお祝いの言葉を述べる場面。',
     prompt: '品格あるお祝いの挨拶として正しいのは？',
     keigoTag: 'business',
-    keigoDirection: '慶事・上級敬語',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
@@ -46,7 +46,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先企業の会長と名刺交換をし、初めて挨拶する場面。',
     prompt: '「以前からお名前は聞いています」を最上級の敬語で伝えるなら？',
     keigoTag: 'kenjougo',
-    keigoDirection: '自分↓（上級謙譲）',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -56,9 +56,9 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'ご高名はかねてより拝聴しております。',
+        text: 'ご高名はかねてより伺っております。',
         isCorrect: true,
-        reason: '「ご高名（立派なお名前・評判）」＋「拝聴（謹んで聞く）」は役員対応にふさわしい最上級表現です。',
+        reason: '「ご高名（立派な評判・お名前）」＋「伺う（聞くの謙譲語Ⅰ）」は役員対応にふさわしい最上級表現です（同じ謙譲語Ⅰの「承っております」も適切です）。',
       },
       {
         id: 'C',
@@ -68,28 +68,28 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'お名前は以前から承っております。',
+        text: 'ご高名はかねてより拝聴しております。',
         isCorrect: false,
-        reason: '「承る」は依頼や注文を引き受ける際に使う謙譲語です。',
+        reason: '「拝聴」は講演や話を謹んで聴く謙譲語であり、評判や名声に対して使うのは誤用です。',
       },
     ],
-    takeaway: '「ご高名はかねてより拝聴しております」は、目上の要人との初対面で使える切り札表現です。',
+    takeaway: '要人との初対面では「ご高名はかねてより伺っております（／承っております）」を使います。「拝聴」は話や講演に使う語です。',
   },
   {
     id: 'exec-003',
     categoryId: 'executive_ceremony',
     isPremium: true,
     difficulty: 3,
-    situation: '取引先の専務のご逝去を知り、担当者へお悔やみのメールを送る場面。',
+    situation: '取引先の専務（仏式）のご逝去を知り、担当者へお悔やみのメールを送る場面。',
     prompt: '弔事のマナー（忌み言葉を避ける等）を守った正しい表現は？',
     keigoTag: 'business',
-    keigoDirection: '弔事マナー',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
         text: 'このたびの悲報に接し、心よりお悔やみ申し上げます。ご冥福をお祈りいたします。',
         isCorrect: true,
-        reason: '忌み言葉や重ね言葉を避け、簡潔かつ厳粛に哀悼の意を表しています。',
+        reason: '忌み言葉や重ね言葉を避け、簡潔かつ厳粛に哀悼の意を表しています（※仏式の場合。宗教不明・キリスト教等では「安らかなご永眠」を用います）。',
       },
       {
         id: 'B',
@@ -120,7 +120,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '自分の講演や発表の冒頭で、聴衆（取引先役員ら）に感謝を述べる場面。',
     prompt: '「貴重なお時間をいただきありがとうございます」と同等の品格ある言い回しは？',
     keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（上級表現）',
+    keigoDirection: '相手↑（尊敬語）',
     choices: [
       {
         id: 'A',
@@ -175,16 +175,16 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         id: 'C',
         text: '力不足ではございますが、ぜひご指導ご鞭撻していただきたいです。',
         isCorrect: false,
-        reason: '「ご〜していただく」は冗長。さらに「ご指導ご鞭撻を賜りますよう」が自然な慣用表現です。',
+        reason: '「ご〜していただく」は誤用です。さらに「ご指導ご鞭撻を賜りますよう」が自然な慣用表現です。',
       },
       {
         id: 'D',
         text: '私には荷が軽すぎるので、ぜひご教授くださいますようお願いします。',
         isCorrect: false,
-        reason: '「荷が軽すぎる」は傲慢な意味になります（謙遜は「荷が重い」）。',
+        reason: '「荷が軽すぎる」は傲慢な意味になります（謙遜は「荷が重い」）。また「ご教授」は学問・技芸を体系的に指導してもらう語であり、一般的な助言や知識の共有には「ご教示」を使います。',
       },
     ],
-    takeaway: '「役不足＝実力に対して役が軽すぎる」は超頻出の誤用。謙遜するときは必ず「力不足」「荷が重い」。',
+    takeaway: '「役不足＝実力に対して役が軽すぎる」は頻出の誤用なので、謙遜は「力不足」「荷が重い」を使います。また「ご教示（知識・方法・助言）」と「ご教授（学問・技芸の体系的指導）」も使い分けます。',
   },
   {
     id: 'exec-006',
@@ -231,7 +231,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先の常務が代表取締役社長に就任したとの知らせを受け、お祝いの書状を送る場面。',
     prompt: '社長就任の祝意と、会社の発展・個人の健康を併せて祈る表現として正しいのは？',
     keigoTag: 'business',
-    keigoDirection: '就任祝い・慶事',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
@@ -258,7 +258,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '役員ポストへの着任には「ご就任」、会社の発展には「ご隆盛」、個人の健康には「ご健勝」を正確に使い分けています。',
       },
     ],
-    takeaway: '社長・役員への着任には「ご就任」。会社には「ご隆盛・ご清栄」、個人には「ご健勝・ご多幸」と対象を正確に合わせます。',
+    takeaway: '社長・役員への着任には「ご就任」を使います。会社には「ご隆盛・ご清栄」、個人には「ご健勝・ご多幸」と対象を正確に合わせます。',
   },
   {
     id: 'exec-008',
@@ -295,7 +295,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「ご〜していただく」は誤用。また「ご観覧」は主に展覧会や演劇の観賞に用い、冊子には「ご高覧」が適切です。',
       },
     ],
-    takeaway: '「見る」の最上級尊敬語は「ご高覧」。契約書・請求書などの確認受領には「ご査収」と明確に使い分けます。',
+    takeaway: '「見る」の最上級尊敬語は「ご高覧」です。契約書・請求書などの確認受領には「ご査収」と明確に使い分けます。',
   },
   {
     id: 'exec-009',
@@ -305,7 +305,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: 'キリスト教式で執り行われる取引先役員の葬儀にあたり、弔電を送る場面。',
     prompt: '宗教に配慮し、キリスト教式の弔事にふさわしいお悔やみ表現は？',
     keigoTag: 'business',
-    keigoDirection: '弔事・宗教配慮',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
@@ -327,12 +327,12 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'ご逝去を悼み、安らかなるご永眠を心よりお祈り申し上げます。',
+        text: 'ご訃報に接し、安らかなるご永眠を心よりお祈り申し上げます。',
         isCorrect: true,
         reason: 'キリスト教では死を神の御許での平安と捉えるため、「安らかなるご永眠（または平安）をお祈り申し上げます」が適切です。',
       },
     ],
-    takeaway: '「ご冥福・成仏・供養・往生」は仏教語。キリスト教には「安らかなご永眠・平安」、神道には「御霊のご平安」を用います。',
+    takeaway: '「ご冥福・成仏・供養・往生」は仏教語です。キリスト教には「安らかなご永眠・平安」、神道には「御霊のご平安」を用います。',
   },
   {
     id: 'exec-010',
@@ -342,7 +342,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先の部長のご尊父が亡くなられ、通夜の会場で遺族（部長）へ直接お悔やみを述べる場面。',
     prompt: '弔事の忌み言葉・重ね言葉を避けた、最も適切な挨拶は？',
     keigoTag: 'business',
-    keigoDirection: '弔事・忌み言葉',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
@@ -379,19 +379,19 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '自社の取締役会長が亡くなったことを、取引先へ公式の訃報文書で通知する場面。',
     prompt: 'ウチ・ソトの原則と弔事マナーを守った、自社側の訃報文として正しいのは？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
         text: '弊社取締役会長 〇〇儀、かねてより療養中のところ、去る〇月〇日に永眠いたしました。',
         isCorrect: true,
-        reason: '社外への通知では自社役員も身内扱い。尊敬の「ご」をつけず、「〇〇儀」「永眠いたしました（または逝去いたしました）」と丁重語で伝えます。',
+        reason: '社外への通知では自社役員も身内扱いです。「逝去」自体が他人の死を敬う尊敬語のため使わず、「〇〇儀」「永眠いたしました（または死去いたしました）」と丁重語で伝えます。',
       },
       {
         id: 'B',
         text: '弊社取締役会長 〇〇儀、かねてより療養中のところ、去る〇月〇日にご逝去されました。',
         isCorrect: false,
-        reason: '社外に対して自社の会長に尊敬語「ご逝去」「〜される」を使うのはウチ・ソトの誤りです。',
+        reason: '「逝去」自体が他人の死を敬う尊敬語であり、社外に対して自社の会長に「ご逝去」「〜される」を使うのはウチ・ソトの誤りです。',
       },
       {
         id: 'C',
@@ -403,10 +403,10 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         id: 'D',
         text: '弊社取締役会長 〇〇儀、去る〇月〇日に死亡いたしました。生前のご厚誼に感謝いたします。',
         isCorrect: false,
-        reason: '「死亡」は事務的・直接的すぎて公式の訃報通知にはふさわしくありません。「永眠」「逝去」を用います。',
+        reason: '「死亡」は事務的・直接的すぎて公式の訃報通知にはふさわしくありません。自社役員の訃報には「永眠」「死去」を用います（「逝去」は他人の死を敬う尊敬語のため自社には使えません）。',
       },
     ],
-    takeaway: '社外への訃報では自社役員でも身内扱い。「ご逝去」は相手方に使い、自社側は「永眠いたしました／逝去いたしました」とします。',
+    takeaway: '社外への訃報では自社役員も身内扱いです。「逝去」自体が他人の死を敬う尊敬語のため相手方に使い、自社側は「永眠いたしました／死去いたしました」とします。',
   },
   {
     id: 'exec-012',
@@ -416,7 +416,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先の担当課長が、本社の営業部長へ昇進を伴う異動をすることになった場面。',
     prompt: '昇進を伴う異動を祝う挨拶として最も適切なのは？',
     keigoTag: 'business',
-    keigoDirection: '異動・栄転祝い',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
@@ -443,7 +443,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「ご立派」は相手を上から評価する響きがあるため、目上や取引先への祝辞には不適切です。',
       },
     ],
-    takeaway: '昇進を伴う異動には「ご栄転おめでとうございます」。単なる配置転換の場合は「ご栄転」は避け、労いと今後の活躍を祈ります。',
+    takeaway: '昇進を伴う異動には「ご栄転おめでとうございます」と祝います。単なる配置転換の場合は「ご栄転」を避け、労いと今後の活躍を祈ります。',
   },
   {
     id: 'exec-013',
@@ -453,7 +453,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '自身が他部署へ異動することになり、これまで担当してきた取引先へ挨拶メールを送る場面。',
     prompt: 'これまでの厚意への感謝と今後の支援をお願いする正しい結びは？',
     keigoTag: 'kenjougo',
-    keigoDirection: '自分↓（異動挨拶）',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -480,7 +480,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「ご苦労」は目下への労いのニュアンスを含むため、目上・取引先に「ご苦労をおかけする」は不適切です。',
       },
     ],
-    takeaway: '異動・退任挨拶の定番は「格別のご厚誼を賜り、厚く御礼申し上げます」「変わらぬご指導ご鞭撻を賜りますよう」。',
+    takeaway: '異動・退任挨拶では「格別のご厚誼を賜り、厚く御礼申し上げます」「変わらぬご指導ご鞭撻を賜りますよう」を使うのが定番です。',
   },
   {
     id: 'exec-014',
@@ -490,7 +490,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '定年退職を迎えるにあたり、社内外でお世話になった方々へ正式な挨拶状を出す場面。',
     prompt: '「大きな過ちもなく無事に勤め終えられたこと」への感謝を述べる慣用表現は？',
     keigoTag: 'business',
-    keigoDirection: '退職・任期満了挨拶',
+    keigoDirection: 'ビジネス慣用',
     choices: [
       {
         id: 'A',
@@ -527,13 +527,13 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '退職する上司や独立開業する取引先へ、感謝やお祝いの品・金一封を贈る場面。',
     prompt: '「寸志」「粗品」「御礼」などの使い分けとして正しいのは？',
     keigoTag: 'business',
-    keigoDirection: '贈答・送別マナー',
+    keigoDirection: '慶事・弔事マナー',
     choices: [
       {
         id: 'A',
         text: '退職される上司へ感謝の品を贈る際は、「寸志」は避け、「御礼」や「感謝」としてお渡しする。',
         isCorrect: true,
-        reason: '「寸志」は「わずかな気持ち」の意で、本来は目上から目下へ贈る語。目上の方へは「御礼」「薄謝」「感謝」などが適切です。',
+        reason: '「寸志」は「わずかな気持ち」の意で、本来は目上から目下へ贈る語です。目上の方へは「御礼」「感謝」や、手土産なら「心ばかり」などが適切です。',
       },
       {
         id: 'B',
@@ -554,17 +554,17 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '取引先役員は目上にあたるため「寸志」は不適切。「心ばかりの品でございますが」と添えるのが上品です。',
       },
     ],
-    takeaway: '「寸志」は目上から目下へ贈る言葉。目上の方へは「御礼」「薄謝」、手土産には「心ばかりの品」を使います。',
+    takeaway: '「寸志」は目上から目下へ贈る言葉です。目上の方へは「御礼」「感謝」、手土産には「心ばかりの品」を使います。',
   },
   {
     id: 'exec-016',
     categoryId: 'executive_ceremony',
     isPremium: true,
     difficulty: 2,
-    situation: '取引先の専務との会食後、上司から専務の印象を尋ねられ、「とても気さくで遠慮なく話せる方でした」と伝える場面。',
+    situation: '取引先との商談や会食について、社内で上司と振り返りのやり取りをしている場面。',
     prompt: '慣用句「気が置けない」を本来の意味で正しく使っている表現は？',
     keigoTag: 'business',
-    keigoDirection: '難関慣用句',
+    keigoDirection: '難関ビジネス語彙',
     choices: [
       {
         id: 'A',
@@ -580,7 +580,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: '専務はとても気が置けないお人柄で、終始なごやかに意見交換ができました。',
+        text: '専務はとても気が置けない方で、終始なごやかに意見交換ができました。',
         isCorrect: true,
         reason: '「気が置けない」は本来「気兼ねや遠慮をする必要がなく、心から打ち解けられる」という好意的な慣用句です。',
       },
@@ -591,14 +591,14 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「不安で安心できない」という意味での誤用です。「気がかり」「安心できない」が適切です。',
       },
     ],
-    takeaway: '「気が置けない＝気兼ねがいらず打ち解けられる」（好意的な表現）。「油断できない」は代表的な誤用です。',
+    takeaway: '「気が置けない」は「気兼ねがいらず打ち解けられる」という好意的な表現です。「油断できない」は代表的な誤用なので注意しましょう。',
   },
   {
     id: 'exec-017',
     categoryId: 'executive_ceremony',
     isPremium: true,
     difficulty: 2,
-    situation: '役員会議に向けて新規事業の企画会議を重ねており、議論が十分に深まって結論が出そうな段階にある場面。',
+    situation: '新規事業プロジェクトの進捗や今後の進め方について、社内で協議・報告している場面。',
     prompt: '「煮詰まる」の本来の意味を正しく使ったビジネス報告は？',
     keigoTag: 'business',
     keigoDirection: '難関ビジネス語彙',
@@ -628,14 +628,14 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '停滞・難航の意味での誤用。「行き詰まり」「難航し」が適切です。',
       },
     ],
-    takeaway: '「煮詰まる＝議論が熟して結論が出る直前」。アイデアが出ない・停滞する状態は「行き詰まる」です。',
+    takeaway: '「煮詰まる」は「議論が熟して結論が出る直前」を意味します。アイデアが出ない・停滞する状態には「行き詰まる」を使います。',
   },
   {
     id: 'exec-018',
     categoryId: 'executive_ceremony',
     isPremium: true,
     difficulty: 3,
-    situation: '経営会議で、抜本的なシステム刷新ではなく一時的な応急処置でやり過ごそうとする案に対し、懸念を述べる場面。',
+    situation: '経営課題や業務上の対応方針について、社内会議で意見を述べている場面。',
     prompt: 'ビジネスで誤用されやすい「姑息（こそく）」を本来の意味で正しく使っている表現は？',
     keigoTag: 'business',
     keigoDirection: '難関ビジネス語彙',
@@ -665,17 +665,17 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「姑息」の「姑」は「しばらく」、「息」は「やすむ」の意。本来は「一時逃れ・その場しのぎ」を指します。',
       },
     ],
-    takeaway: '「姑息＝一時しのぎ・間に合わせ」。「卑怯・ずるい」は誤用なので、経営会議や報告書では本来の意味で使います。',
+    takeaway: '「姑息」は「一時しのぎ・間に合わせ」という意味です。「卑怯・ずるい」は誤用なので、経営会議や報告書では本来の意味で使います。',
   },
   {
     id: 'exec-019',
     categoryId: 'executive_ceremony',
     isPremium: true,
     difficulty: 3,
-    situation: '役員向けプレゼンで、時間の都合上、用意していた詳細資料の一部を省略せざるを得ない場面。',
+    situation: '役員向けプレゼンや式典・社内報告において、項目や紹介の扱いを説明する場面。',
     prompt: '「割愛（かつあい）」の本来の意味とマナーを踏まえ、最も適切な表現は？',
-    keigoTag: 'cushion',
-    keigoDirection: '難関語彙・配慮',
+    keigoTag: 'business',
+    keigoDirection: '難関ビジネス語彙',
     choices: [
       {
         id: 'A',
@@ -702,7 +702,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '提案を不採用・却下する意味で「割愛」を使うのは誤用。不採用なら「見送る」等を用います。',
       },
     ],
-    takeaway: '「割愛＝惜しみつつ思い切って省く」。不要なものの削除には使わず、来賓紹介など人に対して使うのも避けます。',
+    takeaway: '「割愛」は「惜しみつつ思い切って省く」という意味です。不要なものの削除には使わず、来賓紹介など人に対して使うのも避けます。',
   },
   {
     id: 'exec-020',
@@ -712,7 +712,7 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
     situation: '取引先の担当者へ、長らくご無沙汰してしまったことへの詫びや、相手の店舗・企業の印象を伝える場面。',
     prompt: '慣用句「敷居が高い」を本来の意味で正しく使っている表現は？',
     keigoTag: 'business',
-    keigoDirection: '難関慣用句',
+    keigoDirection: '難関ビジネス語彙',
     choices: [
       {
         id: 'A',
@@ -739,6 +739,6 @@ export const EXECUTIVE_CEREMONY_QUESTIONS: Question[] = [
         reason: '「敷居が高い」は本来、不義理や面目のないことがあって相手のもとへ行きにくい状態を意味します。',
       },
     ],
-    takeaway: '「敷居が高い＝不義理や後ろめたさがあって行きにくい」。高級・難解で入りにくい場合は「ハードルが高い」「格式が高い」を使います。',
+    takeaway: '「敷居が高い」は「不義理や後ろめたさがあって行きにくい」という意味です。高級・難解で入りにくい場合は「ハードルが高い」「格式が高い」を使います。',
   },
 ];

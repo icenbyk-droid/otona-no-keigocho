@@ -39,7 +39,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「なるほど」は相手を評価するニュアンスがあり、上司には失礼にあたります。',
       },
     ],
-    takeaway: '上司・取引先には「承知いたしました」または「かしこまりました」が鉄板。',
+    takeaway: '上司・取引先には「承知いたしました」または「かしこまりました」が鉄板です。',
   },
   {
     id: 'office-002',
@@ -76,7 +76,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ございますでしょうか」は過剰で冗長。「どちら様でしょうか」で十分です。',
       },
     ],
-    takeaway: '電話で名前を尋ねるときは「失礼ですが、お名前を伺ってもよろしいでしょうか」。',
+    takeaway: '電話で名前を尋ねるときは「失礼ですが、お名前を伺ってもよろしいでしょうか」と尋ねます。',
   },
   {
     id: 'office-003',
@@ -96,15 +96,15 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'お疲れ様でございました。',
+        text: 'お疲れ様になられました。',
         isCorrect: false,
-        reason: 'やや芝居がかった過剰敬語に聞こえるため、日常の社内挨拶には不自然です。',
+        reason: '「お疲れ様」に尊敬語「〜になられる」をつけるのは誤用です。',
       },
       {
         id: 'C',
         text: 'お疲れ様でした。お先に失礼いたします。',
         isCorrect: false,
-        reason: '相手が先に帰る場面なので「お先に失礼します」は立場が逆です。',
+        reason: '相手が先に帰る場面なので「お先に失礼いたします」は立場が逆です。',
       },
       {
         id: 'D',
@@ -113,7 +113,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '社内の上司・先輩への労いには「お疲れ様でした」が最も自然で適切です。',
       },
     ],
-    takeaway: '「ご苦労様」は目上から目下へ。目上には「お疲れ様です／お疲れ様でした」。',
+    takeaway: '「ご苦労様」は目上から目下への言葉です。目上の方には「お疲れ様です／お疲れ様でした」を使います。',
   },
   {
     id: 'office-004',
@@ -122,8 +122,8 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     difficulty: 2,
     situation: '電話で担当者へ取り次ぐ際、相手を少し待たせる場面。',
     prompt: '保留にする前のひとこととして最も美しい表現は？',
-    keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（尊敬語）',
+    keigoTag: 'kenjougo',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -150,7 +150,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「お〜になる」＋「られる」の二重敬語になっています。',
       },
     ],
-    takeaway: '待ってもらうときは「少々お待ちください」または「少々お待ちいただけますでしょうか」。',
+    takeaway: '待ってもらうときは「少々お待ちください」または「少々お待ちいただけますでしょうか」と伝えます。',
   },
   {
     id: 'office-005',
@@ -187,7 +187,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご賞味」は味わってほしい自慢の料理等に使う語。通常のお茶出しにはやや大げさです。',
       },
     ],
-    takeaway: '相手が食べる・飲むは「召し上がる」、自分が食べる・飲むは「いただく」。',
+    takeaway: '相手が食べる・飲むときは「召し上がる」、自分が食べる・飲むときは「いただく」を使います。',
   },
   {
     id: 'office-006',
@@ -197,7 +197,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '取引先から担当者宛に電話があったが、担当者は別の電話に出ている場面。',
     prompt: '状況を伝え、折り返しを提案する最も適切な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -224,7 +224,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「話中」「かけ直させます」はぶっきらぼうでビジネス電話には不向きです。',
       },
     ],
-    takeaway: '社外電話での取り次ぎは「〜しております」「折り返しご連絡いたしましょうか」が基本。',
+    takeaway: '社外電話での取り次ぎは「〜しております」「折り返しご連絡いたしましょうか」が基本です。',
   },
 
   // --- 上司への報告・連絡・相談 ---
@@ -263,7 +263,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '現在の都合を尋ねる場面に過去形「よろしかったでしょうか」を使うのは誤用です。',
       },
     ],
-    takeaway: '上司に話しかけるときは「恐れ入りますが、ただいま少々お時間よろしいでしょうか」。',
+    takeaway: '上司に話しかけるときは「恐れ入りますが、ただいま少々お時間よろしいでしょうか」と尋ねます。',
   },
   {
     id: 'office-008',
@@ -272,8 +272,8 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     difficulty: 1,
     situation: '作成した企画書を上司に提出し、承認前の確認をお願いする場面。',
     prompt: '「企画書を見てください」を上司へ適切に依頼する表現は？',
-    keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（尊敬語）',
+    keigoTag: 'kenjougo',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -297,10 +297,10 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'D',
         text: 'お手数ですが、企画書をご確認いただけますでしょうか。',
         isCorrect: true,
-        reason: 'クッション言葉と尊敬の依頼表現「ご確認いただけますでしょうか」で自然かつ丁寧です。',
+        reason: 'クッション言葉と丁寧な依頼表現「ご確認いただけますでしょうか」で自然かつ上品です。',
       },
     ],
-    takeaway: '確認をお願いするときは「ご確認いただけますでしょうか」または「ご覧いただけますでしょうか」。',
+    takeaway: '確認をお願いするときは「ご確認いただけますでしょうか」または「ご覧いただけますでしょうか」を使います。',
   },
   {
     id: 'office-009',
@@ -310,7 +310,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '上司から「例の資料、進み具合はどう？」と尋ねられ、8割ほど終わっていて本日中に提出できると答える場面。',
     prompt: '上司への進捗報告として最も自然な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語',
     choices: [
       {
         id: 'A',
@@ -337,7 +337,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「だいたい」は報告として曖昧で、「差し上げる」も目上には恩着せがましく響きます。',
       },
     ],
-    takeaway: '進捗報告は「〜しております」「〜できる見込みです」と簡潔に事実と見通しを伝える。',
+    takeaway: '進捗報告は「〜しております」「〜できる見込みです」と簡潔に事実と見通しを伝えます。',
   },
   {
     id: 'office-010',
@@ -374,7 +374,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '何のミスかという事実と今後の修正対応が抜けており、報告として不十分です。',
       },
     ],
-    takeaway: 'ミス報告は「お詫び→事実→今後の対応」の順で簡潔かつ誠実に伝えるのが鉄則。',
+    takeaway: 'ミス報告は「お詫び→事実→今後の対応」の順で簡潔かつ誠実に伝えるのが鉄則です。',
   },
   {
     id: 'office-011',
@@ -411,7 +411,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「なさる」は尊敬語（相手↑）のため、自分の早退には使えません。',
       },
     ],
-    takeaway: '「させていただく」は、相手の許可を得て自分が恩恵を受ける場面でこそ活きる表現。',
+    takeaway: '「させていただく」は、相手の許可を得て自分が恩恵を受ける場面でこそ活きる表現です。',
   },
   {
     id: 'office-012',
@@ -448,7 +448,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: 'クッション言葉を添え、現在形の丁寧な疑問文で快く相談できています。',
       },
     ],
-    takeaway: '休暇の申請は「恐れ入りますが、〜日に有給休暇をいただいてもよろしいでしょうか」。',
+    takeaway: '休暇の申請は「恐れ入りますが、〜日に有給休暇をいただいてもよろしいでしょうか」と相談します。',
   },
   {
     id: 'office-013',
@@ -485,7 +485,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「存じ上げる」は主に人を知る謙譲語であり、ここは「存じます」が正解です。',
       },
     ],
-    takeaway: '上司の指導には「ご指摘ありがとうございます」「ご教示いただき感謝いたします」。',
+    takeaway: '上司の指導には「ご指摘ありがとうございます」「ご教示いただき感謝いたします」と返します。',
   },
   {
     id: 'office-014',
@@ -522,7 +522,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご無用」は突き放す響きがあり、目上からの感謝への返答としては不適切です。',
       },
     ],
-    takeaway: '目上に感謝されたら「どういたしまして」は避け、「恐れ入ります」「とんでもないことでございます」。',
+    takeaway: '目上に感謝されたら「どういたしまして」は避け、「恐れ入ります」「とんでもないことでございます」と返します。',
   },
   {
     id: 'office-015',
@@ -559,7 +559,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '上司の考えを「訂正する」と表現するのは高圧的で失礼にあたります。',
       },
     ],
-    takeaway: '目上に別案を示すときは「差し出がましいようですが」などのクッション言葉で和らげる。',
+    takeaway: '目上に別案を示すときは「差し出がましいようですが」などのクッション言葉で和らげます。',
   },
   {
     id: 'office-016',
@@ -596,7 +596,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '残る人への配慮と労いを兼ねた、日本の職場で最も標準的な退社挨拶です。',
       },
     ],
-    takeaway: '自分が先に帰るときは「お先に失礼いたします。お疲れ様でした」。',
+    takeaway: '自分が先に帰るときは「お先に失礼いたします。お疲れ様でした」と挨拶します。',
   },
   {
     id: 'office-017',
@@ -633,7 +633,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「おっしゃる」＋「られる」は典型的な二重敬語です。',
       },
     ],
-    takeaway: '社内での会話でも、話題の人物が社外の取引先なら「役職名＋尊敬語」で敬意を表す。',
+    takeaway: '社内での会話でも、話題の人物が社外の取引先なら「役職名＋尊敬語」で敬意を表します。',
   },
 
   // --- 電話応対 ---
@@ -672,7 +672,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「お疲れ様です」は社内の挨拶であり、社外からの外線電話には不適切です。',
       },
     ],
-    takeaway: '外線受電の第一声は「もしもし」を使わず「お電話ありがとうございます。〇〇でございます」。',
+    takeaway: '外線受電の第一声は「もしもし」を使わず、「お電話ありがとうございます。〇〇でございます」と名乗ります。',
   },
   {
     id: 'office-019',
@@ -688,7 +688,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'A',
         text: '大変お待たせいたしました。株式会社〇〇でございます。',
         isCorrect: true,
-        reason: '待たせたことへのひと言を添えてから社名を名乗る、丁寧な電話マナーです。',
+        reason: '待たせたことへのひとことを添えてから社名を名乗る、丁寧な電話マナーです。',
       },
       {
         id: 'B',
@@ -709,7 +709,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '自社名を名乗らずに相手へ名乗らせるのはビジネス電話のマナー違反です。',
       },
     ],
-    takeaway: '3コール以上鳴らしたら「大変お待たせいたしました」＋「社名」で受けるのが基本。',
+    takeaway: '3コール以上鳴らしたら「大変お待たせいたしました」＋「社名」で受けるのが基本です。',
   },
   {
     id: 'office-020',
@@ -741,12 +741,12 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: '申し訳ございません、お電話が少し遠いようです。恐れ入りますが、もう一度お名前を伺えますでしょうか。',
+        text: '申し訳ございません、お電話が少し遠いようです。恐れ入りますが、もう一度お名前を伺ってもよろしいでしょうか。',
         isCorrect: true,
         reason: '回線状況（お電話が遠い）のせいにして相手を立てつつ、謙譲語「伺う」で丁寧に聞き返しています。',
       },
     ],
-    takeaway: '聞き取れないときは「お電話が少し遠いようで…」とクッションを入れ、相手のせいにしない。',
+    takeaway: '聞き取れないときは「お電話が少し遠いようで…」とクッションを入れ、相手のせいにしません。',
   },
   {
     id: 'office-021',
@@ -756,7 +756,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '取引先から営業部の高橋宛に電話があったが、高橋は外出中で15時頃に戻る予定の場面。',
     prompt: '不在と戻り予定時刻を社外の相手に伝える最適な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -783,7 +783,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「出かける」「帰ってまいる」はビジネス電話の外出案内としてはやや砕けた表現です。',
       },
     ],
-    takeaway: '社外電話での外出案内は「あいにく〇〇は外出しておりまして、〇時頃に戻る予定です」。',
+    takeaway: '社外電話での外出案内は「あいにく〇〇は外出しておりまして、〇時頃に戻る予定です」と伝えます。',
   },
   {
     id: 'office-022',
@@ -793,7 +793,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '取引先から担当の鈴木宛に電話があったが、鈴木は一時的に席を外している場面。',
     prompt: '離席中であることを伝え、折り返しを提案する適切な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -820,7 +820,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '相手側にかけ直しを一方的に求める言い方は不親切な印象を与えます。',
       },
     ],
-    takeaway: '一時的な離席は理由を言わず「席を外しております」＋「折り返しご連絡いたしましょうか」。',
+    takeaway: '一時的な離席は理由を言わず、「席を外しております」「折り返しご連絡いたしましょうか」と伝えます。',
   },
   {
     id: 'office-023',
@@ -830,7 +830,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '取引先から担当の中村宛に電話があったが、中村は本日有給休暇を取って休んでいる場面。',
     prompt: '休暇による不在を社外に伝える最も適切な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -857,7 +857,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「欠勤」は不調などのネガティブな響きがあり、「言ってください」も命令調です。',
       },
     ],
-    takeaway: '休暇中の案内は「本日、休みを取っております」と伝え、次回出社日と伝言の有無を確認する。',
+    takeaway: '休暇中の案内は「本日、休みを取っております」と伝え、次回出社日と伝言の有無を確認します。',
   },
   {
     id: 'office-024',
@@ -894,7 +894,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '復唱で正確さを期し、社外からの伝言を身内へ伝える定型表現「申し伝えます」が使えています。',
       },
     ],
-    takeaway: '社外からの伝言を自社社員に伝えるときは「お伝えします」ではなく「申し伝えます」。',
+    takeaway: '社外からの伝言を自社社員に伝えるときは「お伝えします」ではなく「申し伝えます」を使います。',
   },
   {
     id: 'office-025',
@@ -931,7 +931,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「すみません」は軽く、さらに待たせることへの選択肢も提示していません。',
       },
     ],
-    takeaway: '保留が30秒を超えたら一度出てお詫びし、状況説明か折り返し提案をするのがマナー。',
+    takeaway: '保留が30秒を超えたら一度出てお詫びし、状況説明か折り返し提案をするのがマナーです。',
   },
   {
     id: 'office-026',
@@ -963,12 +963,12 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'お掛け間違いになられております。こちらは株式会社〇〇でございます。',
+        text: 'おかけ間違いになられております。こちらは株式会社〇〇でございます。',
         isCorrect: false,
         reason: '「お〜になられる」は二重敬語であり、言い回しも不自然です。',
       },
     ],
-    takeaway: '間違い電話にも「恐れ入りますが、お電話番号をお間違えのようです」と丁寧に応対する。',
+    takeaway: '間違い電話にも「恐れ入りますが、お電話番号をお間違えのようです」と丁寧に応対します。',
   },
   {
     id: 'office-027',
@@ -988,7 +988,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'B',
-        text: 'お疲れ様です。株式会社〇〇の佐藤です。高橋さんはいますか？',
+        text: 'お疲れ様です。株式会社〇〇の佐藤です。高橋さんはいますか。',
         isCorrect: false,
         reason: '「お疲れ様です」は社内向けであり、「さん」「いますか」も社外には砕けすぎです。',
       },
@@ -1005,7 +1005,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「おる」は丁重語（自分側）であり、取引先の相手には尊敬語「いらっしゃる」を使います。',
       },
     ],
-    takeaway: 'こちらから架電するときは「お世話になっております。〇〇の△△と申します。□□様はいらっしゃいますでしょうか」。',
+    takeaway: 'こちらから架電するときは「お世話になっております。〇〇の△△と申します。□□様はいらっしゃいますでしょうか」と切り出します。',
   },
   {
     id: 'office-028',
@@ -1042,7 +1042,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '相手の状況を気遣うクッション言葉を添え、現在形でスマートに確認できています。',
       },
     ],
-    takeaway: '電話がつながったら本題の前に「お忙しいところ恐れ入ります。ただいま少々お時間よろしいでしょうか」。',
+    takeaway: '電話がつながったら本題の前に「お忙しいところ恐れ入ります。ただいま少々お時間よろしいでしょうか」と確認します。',
   },
   {
     id: 'office-029',
@@ -1079,7 +1079,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ごめんください」は訪問時の挨拶であり、電話を切るときには使いません。',
       },
     ],
-    takeaway: '終話時は「それでは失礼いたします」と言い、目上やお客様が切った後に静かに切る。',
+    takeaway: '終話時は「それでは失礼いたします」と言い、目上やお客様が切った後に静かに切ります。',
   },
   {
     id: 'office-030',
@@ -1089,7 +1089,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: '他部署（総務部）の先輩から内線電話があり、「営業部の課長はいらっしゃいますか？」と聞かれた場面（課長は会議中）。',
     prompt: '社内（内線）で自部署の上司が不在であることを伝える最も適切な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -1116,7 +1116,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '先輩に「ご苦労様」は失礼で、「伝えておきます」もぶっきらぼうです。',
       },
     ],
-    takeaway: '外線では上司も呼び捨てだが、社内（内線）では「お疲れ様です」＋「課長は〜おります」が自然。',
+    takeaway: '他部署からの社内内線では「お疲れ様です」＋「課長は〜おります」と伝えるのが自然です。',
   },
 
   // --- 来客・応接 ---
@@ -1132,13 +1132,13 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     choices: [
       {
         id: 'A',
-        text: 'いらっしゃいませ。どなたにお会いになりますか？',
+        text: 'いらっしゃいませ。どなたにお会いになりますか。',
         isCorrect: false,
         reason: '一般企業の受付では「いらっしゃいませ」は接客業寄りのため避けるのが一般的です。',
       },
       {
         id: 'B',
-        text: 'こんにちは。本日はどのようなご用件でお参りになりましたか？',
+        text: 'こんにちは。本日はどのようなご用件でお参りになりましたか。',
         isCorrect: false,
         reason: '「参る」は謙譲語・丁重語であり、お客様の来訪には使えません。',
       },
@@ -1155,7 +1155,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '歓迎の意を丁寧に表し、クッション言葉を添えてアポイントの有無を確認できています。',
       },
     ],
-    takeaway: '一般企業の受付では「ようこそお越しくださいました」または「いつもお世話になっております」。',
+    takeaway: '一般企業の受付では「ようこそお越しくださいました」または「いつもお世話になっております」と迎えます。',
   },
   {
     id: 'office-032',
@@ -1192,7 +1192,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「お連れする」は子どもや目下を引率するニュアンスがあり、来客には不向きです。',
       },
     ],
-    takeaway: '廊下の誘導は「ご案内いたします。どうぞこちらへお進みください」がスマート。',
+    takeaway: '廊下の誘導は「ご案内いたします。どうぞこちらへお進みください」がスマートです。',
   },
   {
     id: 'office-033',
@@ -1229,7 +1229,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '操作盤の前は下座であり、案内役が立って操作を行うべき場所です。',
       },
     ],
-    takeaway: '無人のエレベーターは「自分が先に乗り、お客様が先に降りる」のが基本マナー。',
+    takeaway: '無人のエレベーターは「自分が先に乗り、お客様が先に降りる」のが基本マナーです。',
   },
   {
     id: 'office-034',
@@ -1266,7 +1266,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご着席して」は謙譲語の形であり、相手に使うのは誤用です。',
       },
     ],
-    takeaway: '上座は入り口から最も遠い奥の席。言葉では「上座」と言わず「奥のお席にお掛けください」。',
+    takeaway: '上座は入り口から最も遠い奥の席です。言葉では「上座」と言わず「奥のお席にお掛けください」と案内します。',
   },
   {
     id: 'office-035',
@@ -1276,7 +1276,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     situation: 'お客様を応接室へ案内し、担当の鈴木を呼びに行くため一時退室する場面。',
     prompt: '担当者を呼んでくる旨を伝える最適な表現は？',
     keigoTag: 'teichougo',
-    keigoDirection: '丁重語・ウチソト',
+    keigoDirection: '丁重語（ウチ・ソト）',
     choices: [
       {
         id: 'A',
@@ -1303,7 +1303,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「連れてまいる」は目下や子どもを伴う表現であり、同僚・上司には不自然です。',
       },
     ],
-    takeaway: 'お客様に自社担当者が来ることを伝えるときは「ただいま〇〇が参ります」。',
+    takeaway: 'お客様に自社担当者が来ることを伝えるときは「ただいま〇〇が参ります」と伝えます。',
   },
   {
     id: 'office-036',
@@ -1325,7 +1325,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'B',
         text: '拝見いたしました。よろしくお願いいたします。',
         isCorrect: false,
-        reason: '受け取る瞬間のひと言としては「頂戴いたします」が最も自然です。',
+        reason: '受け取る瞬間のひとこととしては「頂戴いたします」が最も自然です。',
       },
       {
         id: 'C',
@@ -1340,7 +1340,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '名刺を受け取る定型表現「頂戴いたします」に加え、お名前を復唱する丁寧なマナーです。',
       },
     ],
-    takeaway: '名刺を受け取るときは両手で受け取りながら「頂戴いたします。〇〇様でいらっしゃいますね」。',
+    takeaway: '名刺を受け取るときは両手で受け取りながら、「頂戴いたします。〇〇様でいらっしゃいますね」と添えます。',
   },
   {
     id: 'office-037',
@@ -1374,10 +1374,10 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'D',
         text: '恐れ入りますが、お名前の読み方をご教示いただけますか。',
         isCorrect: false,
-        reason: '「ご教示」は専門知識や方法を教えてもらう語であり、名前の読み方には不自然です。',
+        reason: '「ご教示」は主にメールや文書で業務上の情報・方法を尋ねる硬い表現であり、名刺交換の口頭では不自然です。',
       },
     ],
-    takeaway: '難しい漢字の苗字・名前は「恐れ入りますが、どのようにお読みすればよろしいでしょうか」。',
+    takeaway: '難しい漢字の名字・名前は「恐れ入りますが、どのようにお読みすればよろしいでしょうか」と尋ねます。',
   },
   {
     id: 'office-038',
@@ -1414,7 +1414,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご賞味」は相手に勧める語であり、自分の食べる動作に「ご賞味いたす」は誤用です。',
       },
     ],
-    takeaway: '手土産をいただいたら「恐れ入ります。お気遣いいただきありがとうございます。ありがたく頂戴いたします」。',
+    takeaway: '手土産をいただいたら「恐れ入ります。お気遣いいただきありがとうございます。ありがたく頂戴いたします」と受け取ります。',
   },
   {
     id: 'office-039',
@@ -1451,7 +1451,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ありがとう存じます」は古風すぎ、ビジネスの見送りで手を振るのも不適切です。',
       },
     ],
-    takeaway: 'お見送りは「お忙しい中お越しいただきありがとうございました」＋扉が閉まるまでお辞儀。',
+    takeaway: 'お見送りは「お忙しい中お越しいただきありがとうございました」と伝え、扉が閉まるまでお辞儀をします。',
   },
   {
     id: 'office-040',
@@ -1488,7 +1488,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '来訪への配慮・身内への丁重語・代替案の提示がそろった模範的な対応です。',
       },
     ],
-    takeaway: 'アポなし来客で会えないときは「せっかくお越しいただいたところ大変恐縮ですが」＋代替案。',
+    takeaway: 'アポなし来客で会えないときは「せっかくお越しいただいたところ大変恐縮ですが」と添え、代替案を提示します。',
   },
 
   // --- 会議・社内チャット・他部署連携 ---
@@ -1527,7 +1527,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「お静かに」は参加者に対してやや高圧的な印象を与えます。',
       },
     ],
-    takeaway: '会議の開始は「定刻となりましたので、ただいまより〇〇会議を開始いたします」。',
+    takeaway: '会議の開始は「定刻となりましたので、ただいまより〇〇会議を開始いたします」と宣言します。',
   },
   {
     id: 'office-042',
@@ -1564,7 +1564,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご説明差し上げる」は目上に対して恩着せがましく響くため避けます。',
       },
     ],
-    takeaway: '会議で発言を切り出すときは「恐れ入りますが、一点補足（確認）してもよろしいでしょうか」。',
+    takeaway: '会議で発言を切り出すときは「恐れ入りますが、一点補足（確認）してもよろしいでしょうか」と切り出します。',
   },
   {
     id: 'office-043',
@@ -1596,12 +1596,12 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'おっしゃる点もごもっともなのですが、テスト期間の確保という観点から、もう1週間ほど検討の余地はないでしょうか。',
+        text: 'おっしゃるとおりなのですが、テスト期間の確保という観点から、もう1週間ほど検討の余地はないでしょうか。',
         isCorrect: true,
         reason: '一度相手の意見を受け止め（イエス・バット法）、根拠を示して穏やかに提案できています。',
       },
     ],
-    takeaway: '会議での反論は「おっしゃる点もごもっともなのですが」と一度受け止めてから根拠を示す。',
+    takeaway: '会議での反論は「おっしゃるとおりなのですが」と一度受け止めてから根拠を示します。',
   },
   {
     id: 'office-044',
@@ -1610,8 +1610,8 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     difficulty: 1,
     situation: '取引先とのオンライン会議で、資料を画面共有し始めた場面。',
     prompt: '相手に画面が見えているか確認する最も適切な表現は？',
-    keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（尊敬語）',
+    keigoTag: 'kenjougo',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -1623,7 +1623,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'B',
         text: 'ただいま画面を共有いたしました。資料はご覧いただけますでしょうか。',
         isCorrect: true,
-        reason: '「見る」の尊敬語「ご覧になる」の可能形を用いた、簡潔で上品な確認表現です。',
+        reason: '「見る」の尊敬語「ご覧」に「いただく」の可能形を組み合わせた、簡潔で上品な確認表現です。',
       },
       {
         id: 'C',
@@ -1638,7 +1638,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '不要な「させていただく」と、相手の状態に丁重語「おる」を使う誤用が重なっています。',
       },
     ],
-    takeaway: 'オンライン会議の画面確認は「資料はご覧いただけますでしょうか」または「画面は見えていらっしゃいますか」。',
+    takeaway: 'オンライン会議の画面確認は「資料はご覧いただけますでしょうか」または「画面は映っておりますでしょうか」を使います。',
   },
   {
     id: 'office-045',
@@ -1666,7 +1666,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         id: 'C',
         text: '申し訳ございません、通信状況により音声が少し途切れてしまいました。恐れ入りますが、もう一度お話しいただけますでしょうか。',
         isCorrect: true,
-        reason: '原因を通信状況に委ねて相手を気遣い、丁寧に再度のお話しをお願いできています。',
+        reason: '原因を通信状況に委ねて相手を気遣い、丁寧に再度のお話をお願いできています。',
       },
       {
         id: 'D',
@@ -1675,7 +1675,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご発言して」は謙譲語の形であり、相手の行動に使うのは誤用です。',
       },
     ],
-    takeaway: 'Web会議で音声が途切れたら、相手のせいにせず「通信状況により途切れてしまい…もう一度お話しいただけますでしょうか」。',
+    takeaway: 'Web会議で音声が途切れたら、相手のせいにせず「通信状況により途切れてしまい…もう一度お話しいただけますでしょうか」と伝えます。',
   },
   {
     id: 'office-046',
@@ -1684,8 +1684,8 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
     difficulty: 2,
     situation: '会議の議事録を作成し、参加した上司や他部署メンバーへ社内チャットで共有する場面。',
     prompt: '議事録共有のメッセージとして最も適切なのは？',
-    keigoTag: 'sonkeigo',
-    keigoDirection: '相手↑（尊敬語）',
+    keigoTag: 'kenjougo',
+    keigoDirection: '自分↓（謙譲語）',
     choices: [
       {
         id: 'A',
@@ -1712,7 +1712,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご苦労様」は目上に不適切で、「拝見する」も謙譲語のため相手には使えません。',
       },
     ],
-    takeaway: '議事録共有は「共有いたします」＋「修正箇所がございましたら〇日までにお知らせいただけますでしょうか」。',
+    takeaway: '議事録共有は「共有いたします」と添え、「修正箇所がございましたら〇日までにお知らせいただけますでしょうか」と伝えます。',
   },
   {
     id: 'office-047',
@@ -1744,12 +1744,12 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'D',
-        text: 'お疲れ様です。お忙しいところ恐れ入りますが、先月の売上データを共有いただけますでしょうか。勝手ながら明日15時までにお願いできますと幸いです。',
+        text: 'お疲れ様です。お忙しいところ恐れ入りますが、先月の売上データをご共有いただけますでしょうか。勝手ながら明日15時までにお願いできますと幸いです。',
         isCorrect: true,
         reason: 'クッション言葉と具体的な期限の添え方が丁寧で、相手が動きやすい依頼文です。',
       },
     ],
-    takeaway: '他部署への依頼は「お忙しいところ恐れ入りますが」＋「具体的な期限」で配慮と明確さを両立する。',
+    takeaway: '他部署への依頼は「お忙しいところ恐れ入りますが」と具体的な期限を添えて、配慮と明確さを両立します。',
   },
   {
     id: 'office-048',
@@ -1786,7 +1786,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '自分の動作である「承知」に「ご」をつけるのは誤用です。',
       },
     ],
-    takeaway: '社内チャットで上司から依頼を受けたら「承知いたしました」＋「完了目安」を簡潔に返す。',
+    takeaway: '社内チャットで上司から依頼を受けたら、「承知いたしました」に完了目安を添えて簡潔に返します。',
   },
   {
     id: 'office-049',
@@ -1812,7 +1812,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
       },
       {
         id: 'C',
-        text: 'お忙しいところ恐れ入ります。先日お願いいたしました請求書の件、その後の進捗はいかがでしょうか。行き違いで既に発行済みでしたら申し訳ございません。',
+        text: 'お忙しいところ恐れ入ります。先日お願いいたしました請求書の件、その後の進捗はいかがでしょうか。行き違いですでに発行済みでしたら申し訳ございません。',
         isCorrect: true,
         reason: 'クッション言葉と「行き違いでしたら…」の気遣いを添え、角を立てず催促できています。',
       },
@@ -1823,7 +1823,7 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「いつ頃になる」は時期の表現であり人の動作ではないため、尊敬語「なられる」は誤用です。',
       },
     ],
-    takeaway: '催促するときは「進捗はいかがでしょうか」＋「行き違いでしたら申し訳ございません」で角を防ぐ。',
+    takeaway: '催促するときは「進捗はいかがでしょうか」に「行き違いでしたら申し訳ございません」を添えて角を防ぎます。',
   },
   {
     id: 'office-050',
@@ -1860,6 +1860,6 @@ export const OFFICE_PHONE_QUESTIONS: Question[] = [
         reason: '「ご苦労様」は目上や社外の相手に対して失礼にあたります。',
       },
     ],
-    takeaway: '社外を含む会議の締めは「お忙しい中お集まりいただきありがとうございました」＋次のアクション提示。',
+    takeaway: '社外を含む会議の締めは「お忙しい中お集まりいただきありがとうございました」に次のアクションを添えて結びます。',
   },
 ];
